@@ -1,7 +1,85 @@
 {
-  "actualizado": "2026-11-27T18:21:33.879338-05:00",
+  "actualizado": "2026-11-30T08:45:52.893930-05:00",
   "contador_grupo": 188,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 7.0543,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-11-30",
+      "notas": "prob=0.894 score_fund=63.4 sent=0.0 (n=0)",
+      "proba": 0.8945,
+      "resistencia": 91.0,
+      "score_fundamental": 63.4,
+      "sector": "Information Technology",
+      "target_analista": 144.81818,
+      "ticker": "FLEX",
+      "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    },
+    {
+      "atr": 2.4611,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-11-30",
+      "notas": "prob=0.894 score_fund=75.8 sent=0.0 (n=0)",
+      "proba": 0.8945,
+      "resistencia": 33.5,
+      "score_fundamental": 75.8,
+      "sector": "Information Technology",
+      "target_analista": 43.6,
+      "ticker": "SMCI",
+      "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    },
+    {
+      "atr": 22.622,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-11-30",
+      "notas": "prob=0.894 score_fund=86.5 sent=0.0 (n=0)",
+      "proba": 0.8945,
+      "resistencia": 284.16,
+      "score_fundamental": 86.5,
+      "sector": "Information Technology",
+      "target_analista": 405.25,
+      "ticker": "TER",
+      "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    },
+    {
+      "atr": 27.3967,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-11-30",
+      "notas": "prob=0.894 score_fund=94.0 sent=0.0 (n=0)",
+      "proba": 0.8945,
+      "resistencia": 377.99,
+      "score_fundamental": 94.0,
+      "sector": "Information Technology",
+      "target_analista": 591.0833,
+      "ticker": "WDC",
+      "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    },
+    {
+      "atr": 4.1443,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-11-30",
+      "notas": "prob=0.893 score_fund=77.8 sent=0.0 (n=0)",
+      "proba": 0.8934,
+      "resistencia": 55.851,
+      "score_fundamental": 77.8,
+      "sector": "Information Technology",
+      "target_analista": 65.82095,
+      "ticker": "HPE",
+      "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -1040,11 +1118,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46081933007"
     },
     "preapertura": {
-      "cuando": "2026-11-27T08:46:18.627803-05:00",
-      "run": "45969942331",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/45969942331"
+      "cuando": "2026-11-30T08:45:52.893894-05:00",
+      "run": "46385867534",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46385867534"
     }
   },
   "ultima_postcierre": "2026-11-27",
-  "ultima_preapertura": "2026-11-27"
+  "ultima_preapertura": "2026-11-30"
 }
