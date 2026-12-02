@@ -2338,3 +2338,8 @@ registrado debajo con su evidencia._
 - Precisión walk-forward (fresca): 84.8% (señales=10264).
 - Operaciones cerradas nuevas desde 2026-10-01: 39.
 - **Cambio de umbral:** 0.79 → 0.82 (≥30 cierres nuevos + evidencia WF).
+## 2026-12-01 — Reentrenamiento mensual
+- Datos: 237,697 eventos, hasta 2026-11-13.
+- Precisión walk-forward (fresca): 81.9% (señales=13709).
+- Operaciones cerradas nuevas desde 2026-11-01: 82.
+- **Cambio de umbral:** 0.82 → 0.74 (≥30 cierres nuevos + evidencia WF).
