@@ -189,3 +189,9 @@ COIN | dd=75.4% | prob=0.836 | ENTRADA SOLO EN CARTERA A: ya hay posición abier
 INTC | dd=56.1% | prob=0.836 | ENTRADA SOLO EN CARTERA A: ya hay posición abierta en Cartera B.
 LRCX | dd=52.8% | prob=0.836 | ENTRADA SOLO EN CARTERA A: ya hay posición abierta en Cartera B.
 DECIDIDAS PARA ENTRAR HOY (3): ['COIN', 'INTC', 'LRCX']
+
+===== escaneo postcierre 2026-12-02 18:00:43 ET =====
+POST-CIERRE 2026-12-02
+entradas ejecutadas: ['FLEX', 'TER', 'WDC', 'HPE', 'COIN', 'INTC', 'LRCX']
+cambios de objetivo: 24
+cierres: [('BE', 'A', 'objetivo', 0.5226), ('COHR', 'A', 'objetivo', 0.4008), ('SNDK', 'B', 'tiempo', -0.8912), ('MRVL', 'B', 'tiempo', 0.0409), ('CIEN', 'B', 'tiempo', 0.1037), ('DELL', 'B', 'tiempo', 0.0889), ('INTC', 'B', 'tiempo', 0.0969), ('TER', 'B', 'tiempo', 0.007), ('VRT', 'B', 'tiempo', 0.0426), ('COIN', 'B', 'tiempo', -0.0616), ('COHR', 'B', 'objetivo', 0.4008), ('BE', 'B', 'objetivo', 0.3666)]
