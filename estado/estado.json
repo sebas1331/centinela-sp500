@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T08:45:52.893930-05:00",
+  "actualizado": "2026-12-02T08:46:03.870382-05:00",
   "contador_grupo": 188,
   "entradas_pendientes": [
     {
@@ -78,6 +78,51 @@
       "target_analista": 65.82095,
       "ticker": "HPE",
       "timestamp_escaneo": "2026-11-30T08:45:05.001370-05:00"
+    },
+    {
+      "atr": 8.5718,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-02",
+      "notas": "prob=0.835 score_fund=21.7 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.8355,
+      "resistencia": 153.33,
+      "score_fundamental": 21.7,
+      "sector": "Financials",
+      "target_analista": 187.74055,
+      "ticker": "COIN",
+      "timestamp_escaneo": "2026-12-02T08:45:05.001455-05:00"
+    },
+    {
+      "atr": 5.0964,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-02",
+      "notas": "prob=0.835 score_fund=33.0 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.8355,
+      "resistencia": 64.06,
+      "score_fundamental": 33.0,
+      "sector": "Information Technology",
+      "target_analista": 89.2093,
+      "ticker": "INTC",
+      "timestamp_escaneo": "2026-12-02T08:45:05.001455-05:00"
+    },
+    {
+      "atr": 16.6698,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-02",
+      "notas": "prob=0.835 score_fund=85.4 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 241.6,
+      "score_fundamental": 85.4,
+      "sector": "Information Technology",
+      "target_analista": 360.43332,
+      "ticker": "LRCX",
+      "timestamp_escaneo": "2026-12-02T08:45:05.001455-05:00"
     }
   ],
   "posiciones": {
@@ -1118,11 +1163,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46081933007"
     },
     "preapertura": {
-      "cuando": "2026-11-30T08:45:52.893894-05:00",
-      "run": "46385867534",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46385867534"
+      "cuando": "2026-12-02T08:46:03.870361-05:00",
+      "run": "46847916873",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46847916873"
     }
   },
   "ultima_postcierre": "2026-11-27",
-  "ultima_preapertura": "2026-11-30"
+  "ultima_preapertura": "2026-12-02"
 }
