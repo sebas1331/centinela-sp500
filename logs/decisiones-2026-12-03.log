@@ -176,3 +176,9 @@ LITE | dd=48.6% | prob=0.903 | ENTRADA DESCARTADA: ya hay posición abierta en C
 DELL | dd=40.0% | prob=0.892 | ENTRADA SOLO EN CARTERA B: ya hay posición abierta en Cartera A.
 MRVL | dd=53.3% | prob=0.892 | ENTRADA SOLO EN CARTERA B: ya hay posición abierta en Cartera A.
 DECIDIDAS PARA ENTRAR HOY (3): ['BE', 'DELL', 'MRVL']
+
+===== escaneo postcierre 2026-12-03 18:01:05 ET =====
+POST-CIERRE 2026-12-03
+entradas ejecutadas: ['BE']
+cambios de objetivo: 17
+cierres: [('P', 'A', 'objetivo', 0.3636), ('FLEX', 'B', 'tiempo', 0.0268), ('DDOG', 'B', 'tiempo', 0.0938), ('LRCX', 'B', 'tiempo', -0.0453), ('P', 'B', 'objetivo', 0.3636)]
