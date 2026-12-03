@@ -1,50 +1,22 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-02T18:01:17.425018-05:00",
+  "generado": "2026-12-03T08:46:34.184468-05:00",
   "ordenes": [
-    {
-      "acciones": 11,
-      "cartera": "A",
-      "fecha_limite": "2026-12-15",
-      "id": "2026-12-02|A|COIN|compra",
-      "id_operacion": null,
-      "objetivo": 153.33,
-      "precio_simulador": null,
-      "referencia": 109.59,
-      "sesion": "2026-12-02",
-      "stop": 96.44,
-      "ticker": "COIN",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 19,
-      "cartera": "A",
-      "fecha_limite": "2026-12-15",
-      "id": "2026-12-02|A|INTC|compra",
-      "id_operacion": null,
-      "objetivo": 89.21,
-      "precio_simulador": null,
-      "referencia": 62.54,
-      "sesion": "2026-12-02",
-      "stop": 55.04,
-      "ticker": "INTC",
-      "tipo": "compra"
-    },
     {
       "acciones": 5,
       "cartera": "A",
-      "fecha_limite": "2026-12-15",
-      "id": "2026-12-02|A|LRCX|compra",
+      "fecha_limite": "2026-12-16",
+      "id": "2026-12-03|A|BE|compra",
       "id_operacion": null,
-      "objetivo": 241.6,
+      "objetivo": 278.73,
       "precio_simulador": null,
-      "referencia": 207.14,
-      "sesion": "2026-12-02",
-      "stop": 182.28,
-      "ticker": "LRCX",
+      "referencia": 225.79,
+      "sesion": "2026-12-03",
+      "stop": 198.7,
+      "ticker": "BE",
       "tipo": "compra"
     }
   ],
-  "sesion": "2026-12-02"
+  "sesion": "2026-12-03"
 }
