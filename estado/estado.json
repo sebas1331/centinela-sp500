@@ -1,7 +1,54 @@
 {
-  "actualizado": "2026-12-02T18:00:43.570190-05:00",
+  "actualizado": "2026-12-03T08:46:02.326776-05:00",
   "contador_grupo": 196,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 22.2915,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-03",
+      "notas": "prob=0.892 score_fund=59.5 sent=0.0 (n=0)",
+      "proba": 0.892,
+      "resistencia": 232.25,
+      "score_fundamental": 59.5,
+      "sector": "Industrials",
+      "target_analista": 278.73077,
+      "ticker": "BE",
+      "timestamp_escaneo": "2026-12-03T08:45:05.001764-05:00"
+    },
+    {
+      "atr": 33.8802,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-03",
+      "notas": "prob=0.892 score_fund=69.0 sent=0.0 (n=0)",
+      "proba": 0.892,
+      "resistencia": 394.53,
+      "score_fundamental": 69.0,
+      "sector": "Information Technology",
+      "target_analista": 476.16,
+      "ticker": "DELL",
+      "timestamp_escaneo": "2026-12-03T08:45:05.001764-05:00"
+    },
+    {
+      "atr": 14.9781,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-03",
+      "notas": "prob=0.892 score_fund=51.5 sent=0.0 (n=0)",
+      "proba": 0.892,
+      "resistencia": 174.53,
+      "score_fundamental": 51.5,
+      "sector": "Information Technology",
+      "target_analista": 257.4929,
+      "ticker": "MRVL",
+      "timestamp_escaneo": "2026-12-03T08:45:05.001764-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -944,11 +991,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46936012040"
     },
     "preapertura": {
-      "cuando": "2026-12-02T08:46:03.870361-05:00",
-      "run": "46847916873",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46847916873"
+      "cuando": "2026-12-03T08:46:02.326753-05:00",
+      "run": "47071034318",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47071034318"
     }
   },
   "ultima_postcierre": "2026-12-02",
-  "ultima_preapertura": "2026-12-02"
+  "ultima_preapertura": "2026-12-03"
 }
