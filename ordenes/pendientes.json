@@ -1,36 +1,7 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-03T18:01:44.088090-05:00",
-  "ordenes": [
-    {
-      "acciones": 5,
-      "cartera": "A",
-      "fecha_limite": "2026-12-16",
-      "id": "2026-12-03|A|BE|compra",
-      "id_operacion": null,
-      "objetivo": 278.73,
-      "precio_simulador": null,
-      "referencia": 225.79,
-      "sesion": "2026-12-03",
-      "stop": 198.7,
-      "ticker": "BE",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 11,
-      "cartera": "A",
-      "fecha_limite": "2026-12-04",
-      "id": "2026-12-04|A|MRVL|venta_tiempo",
-      "id_operacion": 274,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-04",
-      "stop": null,
-      "ticker": "MRVL",
-      "tipo": "venta_tiempo"
-    }
-  ],
-  "sesion": "2026-12-03"
+  "generado": "2026-12-04T18:01:43.146034-05:00",
+  "ordenes": [],
+  "sesion": "2026-12-04"
 }
