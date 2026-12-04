@@ -1,0 +1,6 @@
+
+===== escaneo postcierre 2026-12-04 18:01:05 ET =====
+POST-CIERRE 2026-12-04
+entradas ejecutadas: []
+cambios de objetivo: 4
+cierres: [('MRVL', 'A', 'tiempo', 0.1444), ('COIN', 'A', 'stop', -0.12), ('LITE', 'B', 'tiempo', 0.1201)]
