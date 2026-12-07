@@ -1,7 +1,50 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-04T18:01:43.146034-05:00",
-  "ordenes": [],
-  "sesion": "2026-12-04"
+  "generado": "2026-12-07T08:46:29.509120-05:00",
+  "ordenes": [
+    {
+      "acciones": 5,
+      "cartera": "A",
+      "fecha_limite": "2026-12-18",
+      "id": "2026-12-07|A|COHR|compra",
+      "id_operacion": null,
+      "objetivo": 367.12,
+      "precio_simulador": null,
+      "referencia": 244.3,
+      "sesion": "2026-12-07",
+      "stop": 214.98,
+      "ticker": "COHR",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 14,
+      "cartera": "A",
+      "fecha_limite": "2026-12-18",
+      "id": "2026-12-07|A|COIN|compra",
+      "id_operacion": null,
+      "objetivo": 139.75,
+      "precio_simulador": null,
+      "referencia": 91.32,
+      "sesion": "2026-12-07",
+      "stop": 80.36,
+      "ticker": "COIN",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 8,
+      "cartera": "A",
+      "fecha_limite": "2026-12-18",
+      "id": "2026-12-07|A|MRVL|compra",
+      "id_operacion": null,
+      "objetivo": 181.26,
+      "precio_simulador": null,
+      "referencia": 151.91,
+      "sesion": "2026-12-07",
+      "stop": 133.68,
+      "ticker": "MRVL",
+      "tipo": "compra"
+    }
+  ],
+  "sesion": "2026-12-07"
 }
