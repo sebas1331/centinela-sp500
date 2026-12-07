@@ -1,7 +1,85 @@
 {
-  "actualizado": "2026-12-04T18:01:05.441252-05:00",
+  "actualizado": "2026-12-07T08:45:54.242117-05:00",
   "contador_grupo": 199,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 61.3724,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-07",
+      "notas": "prob=0.903 score_fund=57.5 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.9026,
+      "resistencia": 678.67,
+      "score_fundamental": 57.5,
+      "sector": "Information Technology",
+      "target_analista": 1026.0327,
+      "ticker": "LITE",
+      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
+    },
+    {
+      "atr": 24.8314,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-07",
+      "notas": "prob=0.892 score_fund=60.2 sent=0.0 (n=0)",
+      "proba": 0.892,
+      "resistencia": 276.75,
+      "score_fundamental": 60.2,
+      "sector": "Information Technology",
+      "target_analista": 367.1185,
+      "ticker": "COHR",
+      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
+    },
+    {
+      "atr": 8.4895,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-07",
+      "notas": "prob=0.892 score_fund=23.5 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.892,
+      "resistencia": 139.75,
+      "score_fundamental": 23.5,
+      "sector": "Financials",
+      "target_analista": 182.21278,
+      "ticker": "COIN",
+      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
+    },
+    {
+      "atr": 14.6729,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-07",
+      "notas": "prob=0.868 score_fund=51.5 sent=0.0 (n=0)",
+      "proba": 0.8684,
+      "resistencia": 174.53,
+      "score_fundamental": 51.5,
+      "sector": "Information Technology",
+      "target_analista": 256.04712,
+      "ticker": "MRVL",
+      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
+    },
+    {
+      "atr": 24.0089,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-07",
+      "notas": "prob=0.835 score_fund=62.0 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 305.29,
+      "score_fundamental": 62.0,
+      "sector": "Information Technology",
+      "target_analista": 480.24072,
+      "ticker": "CIEN",
+      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -822,11 +900,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47438058323"
     },
     "preapertura": {
-      "cuando": "2026-12-03T08:46:02.326753-05:00",
-      "run": "47071034318",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47071034318"
+      "cuando": "2026-12-07T08:45:54.242100-05:00",
+      "run": "47784201400",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47784201400"
     }
   },
   "ultima_postcierre": "2026-12-04",
-  "ultima_preapertura": "2026-12-03"
+  "ultima_preapertura": "2026-12-07"
 }
