@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:42:59.631487-05:00",
+  "actualizado": "2026-12-08T01:51:56.616231-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-07T23:03:51.260216-05:00",
@@ -44,11 +44,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/46792289868"
     },
     "ventas": {
-      "cuando": "2026-12-08T01:31:28.300499-05:00",
-      "detalle": "2 salida(s) por tiempo de hoy SIN HACER (SMCI, VRT); el respaldo llegó a las 01:31 ET (faltan 869 min para el cierre: más de 30). Mañana las cierra el plan B en la apertura.",
+      "cuando": "2026-12-08T01:51:56.616231-05:00",
+      "detalle": "2 salida(s) por tiempo de hoy SIN HACER (SMCI, VRT); el respaldo llegó a las 01:51 ET (faltan 848 min para el cierre: más de 30). Mañana las cierra el plan B en la apertura.",
       "resultado": "fallo:fuera-de-ventana",
-      "run": "48002829766",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48002829766"
+      "run": "48005558351",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48005558351"
     },
     "vigilante": {
       "cuando": "2026-12-07T22:46:44.861189-05:00",
