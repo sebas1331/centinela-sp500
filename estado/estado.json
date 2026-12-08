@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-07T23:14:00.353963-05:00",
+  "actualizado": "2026-12-08T08:46:15.396207-05:00",
   "contador_grupo": 204,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 21.5256,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-08",
+      "notas": "prob=0.903 score_fund=59.5 sent=0.0 (n=0)",
+      "proba": 0.9026,
+      "resistencia": 234.15,
+      "score_fundamental": 59.5,
+      "sector": "Industrials",
+      "target_analista": 278.73077,
+      "ticker": "BE",
+      "timestamp_escaneo": "2026-12-08T08:45:05.001505-05:00"
+    },
+    {
+      "atr": 6.514,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-08",
+      "notas": "prob=0.892 score_fund=63.4 sent=0.0 (n=0)",
+      "proba": 0.892,
+      "resistencia": 83.61,
+      "score_fundamental": 63.4,
+      "sector": "Information Technology",
+      "target_analista": 144.81818,
+      "ticker": "FLEX",
+      "timestamp_escaneo": "2026-12-08T08:45:05.001505-05:00"
+    },
+    {
+      "atr": 20.6933,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-08",
+      "notas": "prob=0.868 score_fund=86.6 sent=0.0 (n=0)",
+      "proba": 0.8684,
+      "resistencia": 273.22,
+      "score_fundamental": 86.6,
+      "sector": "Information Technology",
+      "target_analista": 394.0,
+      "ticker": "TER",
+      "timestamp_escaneo": "2026-12-08T08:45:05.001505-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -952,11 +998,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47984774601"
     },
     "preapertura": {
-      "cuando": "2026-12-07T08:45:54.242100-05:00",
-      "run": "47784201400",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47784201400"
+      "cuando": "2026-12-08T08:46:15.396185-05:00",
+      "run": "48047291953",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48047291953"
     }
   },
   "ultima_postcierre": "2026-12-07",
-  "ultima_preapertura": "2026-12-07"
+  "ultima_preapertura": "2026-12-08"
 }
