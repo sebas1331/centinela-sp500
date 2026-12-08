@@ -182,3 +182,9 @@ SMCI | dd=80.0% | prob=0.853 | ENTRADA DESCARTADA: ya hay posición abierta en C
 AMD | dd=31.5% | prob=0.836 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 CIEN | dd=73.7% | prob=0.836 | ENTRADA SOLO EN CARTERA B: ya hay posición abierta en Cartera A.
 DECIDIDAS PARA ENTRAR HOY (5): ['LITE', 'COHR', 'COIN', 'MRVL', 'CIEN']
+
+===== escaneo postcierre 2026-12-07 23:14:00 ET =====
+POST-CIERRE 2026-12-07
+entradas ejecutadas: ['COHR', 'COIN', 'MRVL']
+cambios de objetivo: 6
+cierres: [('BE', 'A', 'stop', -0.1305), ('AMD', 'B', 'tiempo', -0.1011)]

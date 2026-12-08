@@ -1,85 +1,7 @@
 {
-  "actualizado": "2026-12-07T08:45:54.242117-05:00",
-  "contador_grupo": 199,
-  "entradas_pendientes": [
-    {
-      "atr": 61.3724,
-      "carteras": [
-        "B"
-      ],
-      "fecha_decision": "2026-12-07",
-      "notas": "prob=0.903 score_fund=57.5 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
-      "proba": 0.9026,
-      "resistencia": 678.67,
-      "score_fundamental": 57.5,
-      "sector": "Information Technology",
-      "target_analista": 1026.0327,
-      "ticker": "LITE",
-      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
-    },
-    {
-      "atr": 24.8314,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-07",
-      "notas": "prob=0.892 score_fund=60.2 sent=0.0 (n=0)",
-      "proba": 0.892,
-      "resistencia": 276.75,
-      "score_fundamental": 60.2,
-      "sector": "Information Technology",
-      "target_analista": 367.1185,
-      "ticker": "COHR",
-      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
-    },
-    {
-      "atr": 8.4895,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-07",
-      "notas": "prob=0.892 score_fund=23.5 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
-      "proba": 0.892,
-      "resistencia": 139.75,
-      "score_fundamental": 23.5,
-      "sector": "Financials",
-      "target_analista": 182.21278,
-      "ticker": "COIN",
-      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
-    },
-    {
-      "atr": 14.6729,
-      "carteras": [
-        "A"
-      ],
-      "fecha_decision": "2026-12-07",
-      "notas": "prob=0.868 score_fund=51.5 sent=0.0 (n=0)",
-      "proba": 0.8684,
-      "resistencia": 174.53,
-      "score_fundamental": 51.5,
-      "sector": "Information Technology",
-      "target_analista": 256.04712,
-      "ticker": "MRVL",
-      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
-    },
-    {
-      "atr": 24.0089,
-      "carteras": [
-        "B"
-      ],
-      "fecha_decision": "2026-12-07",
-      "notas": "prob=0.835 score_fund=62.0 sent=0.0 (n=0)",
-      "proba": 0.8355,
-      "resistencia": 305.29,
-      "score_fundamental": 62.0,
-      "sector": "Information Technology",
-      "target_analista": 480.24072,
-      "ticker": "CIEN",
-      "timestamp_escaneo": "2026-12-07T08:45:05.001300-05:00"
-    }
-  ],
+  "actualizado": "2026-12-07T23:14:00.353963-05:00",
+  "contador_grupo": 204,
+  "entradas_pendientes": [],
   "posiciones": {
     "A": [
       {
@@ -397,10 +319,15 @@
             "fecha": "2026-12-04",
             "motivo": "recálculo: ATR=6.64, resistencia=83.61",
             "objetivo": 85.254
+          },
+          {
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=6.51, resistencia=83.61",
+            "objetivo": 84.998
           }
         ],
         "id": 302,
-        "objetivo": 85.254,
+        "objetivo": 84.998,
         "objetivo_inicial": 91.0,
         "portafolio": "A",
         "proba": 0.8945,
@@ -560,68 +487,81 @@
         "ticker": "LRCX"
       },
       {
-        "atr_entrada": 22.2915,
-        "dia_limite": "2026-12-16",
-        "entrada": 231.74,
-        "fecha_entrada": "2026-12-03",
-        "grupo": 197,
+        "atr_entrada": 24.8314,
+        "dia_limite": "2026-12-18",
+        "entrada": 226.95,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 201,
         "historial_objetivos": [
           {
-            "fecha": "2026-12-03",
+            "fecha": "2026-12-07",
             "motivo": "objetivo inicial",
-            "objetivo": 278.7308
+            "objetivo": 367.1185
           },
           {
-            "fecha": "2026-12-03",
-            "motivo": "recálculo: ATR=21.41, resistencia=234.14",
-            "objetivo": 274.5571
-          },
-          {
-            "fecha": "2026-12-04",
-            "motivo": "recálculo: ATR=21.19, resistencia=234.15",
-            "objetivo": 274.1229
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=24.89, resistencia=276.75",
+            "objetivo": 276.75
           }
         ],
-        "id": 312,
-        "objetivo": 274.1229,
-        "objetivo_inicial": 278.7308,
+        "id": 317,
+        "objetivo": 276.75,
+        "objetivo_inicial": 367.1185,
         "portafolio": "A",
         "proba": 0.892,
-        "score_fundamental": 59.5,
-        "sector": "Industrials",
-        "stop": 203.9312,
-        "ticker": "BE"
+        "score_fundamental": 60.2,
+        "sector": "Information Technology",
+        "stop": 199.716,
+        "ticker": "COHR"
+      },
+      {
+        "atr_entrada": 8.4895,
+        "dia_limite": "2026-12-18",
+        "entrada": 90.75,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 202,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 139.75
+          }
+        ],
+        "id": 319,
+        "objetivo": 139.75,
+        "objetivo_inicial": 139.75,
+        "portafolio": "A",
+        "proba": 0.892,
+        "score_fundamental": 23.5,
+        "sector": "Financials",
+        "stop": 79.86,
+        "ticker": "COIN"
+      },
+      {
+        "atr_entrada": 14.6729,
+        "dia_limite": "2026-12-18",
+        "entrada": 143.65,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 203,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 174.53
+          }
+        ],
+        "id": 321,
+        "objetivo": 174.53,
+        "objetivo_inicial": 174.53,
+        "portafolio": "A",
+        "proba": 0.8684,
+        "score_fundamental": 51.5,
+        "sector": "Information Technology",
+        "stop": 126.412,
+        "ticker": "MRVL"
       }
     ],
     "B": [
-      {
-        "atr_entrada": 45.4074,
-        "dia_limite": "2026-12-07",
-        "entrada": 476.92,
-        "fecha_entrada": "2026-11-23",
-        "grupo": 172,
-        "historial_objetivos": [
-          {
-            "fecha": "2026-11-23",
-            "motivo": "objetivo inicial",
-            "objetivo": 657.7429
-          },
-          {
-            "fecha": "2026-11-24",
-            "motivo": "recálculo: ATR=46.79, resistencia=594.00",
-            "objetivo": 594.0
-          }
-        ],
-        "id": 281,
-        "objetivo": 594.0,
-        "objetivo_inicial": 657.7429,
-        "portafolio": "B",
-        "proba": 0.8945,
-        "score_fundamental": 67.4,
-        "sector": "Information Technology",
-        "stop": null,
-        "ticker": "AMD"
-      },
       {
         "atr_entrada": 52.9761,
         "dia_limite": "2026-12-08",
@@ -818,10 +758,15 @@
             "fecha": "2026-12-04",
             "motivo": "recálculo: ATR=21.19, resistencia=234.15",
             "objetivo": 274.1229
+          },
+          {
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=21.53, resistencia=234.15",
+            "objetivo": 274.7912
           }
         ],
         "id": 313,
-        "objetivo": 274.1229,
+        "objetivo": 274.7912,
         "objetivo_inicial": 278.7308,
         "portafolio": "B",
         "proba": 0.892,
@@ -879,10 +824,15 @@
             "fecha": "2026-12-03",
             "motivo": "recálculo: ATR=14.75, resistencia=174.53",
             "objetivo": 185.7279
+          },
+          {
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=14.55, resistencia=174.53",
+            "objetivo": 185.3183
           }
         ],
         "id": 315,
-        "objetivo": 185.7279,
+        "objetivo": 185.3183,
         "objetivo_inicial": 186.1762,
         "portafolio": "B",
         "proba": 0.892,
@@ -890,14 +840,116 @@
         "sector": "Information Technology",
         "stop": null,
         "ticker": "MRVL"
+      },
+      {
+        "atr_entrada": 61.3724,
+        "dia_limite": "2026-12-18",
+        "entrada": 540.31,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 200,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 678.67
+          }
+        ],
+        "id": 316,
+        "objetivo": 678.67,
+        "objetivo_inicial": 678.67,
+        "portafolio": "B",
+        "proba": 0.9026,
+        "score_fundamental": 57.5,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "LITE"
+      },
+      {
+        "atr_entrada": 24.8314,
+        "dia_limite": "2026-12-18",
+        "entrada": 226.95,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 201,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 367.1185
+          },
+          {
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=24.89, resistencia=276.75",
+            "objetivo": 276.75
+          }
+        ],
+        "id": 318,
+        "objetivo": 276.75,
+        "objetivo_inicial": 367.1185,
+        "portafolio": "B",
+        "proba": 0.892,
+        "score_fundamental": 60.2,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "COHR"
+      },
+      {
+        "atr_entrada": 8.4895,
+        "dia_limite": "2026-12-18",
+        "entrada": 90.75,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 202,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 139.75
+          }
+        ],
+        "id": 320,
+        "objetivo": 139.75,
+        "objetivo_inicial": 139.75,
+        "portafolio": "B",
+        "proba": 0.892,
+        "score_fundamental": 23.5,
+        "sector": "Financials",
+        "stop": null,
+        "ticker": "COIN"
+      },
+      {
+        "atr_entrada": 24.0089,
+        "dia_limite": "2026-12-18",
+        "entrada": 263.5,
+        "fecha_entrada": "2026-12-07",
+        "grupo": 204,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-07",
+            "motivo": "objetivo inicial",
+            "objetivo": 311.5178
+          },
+          {
+            "fecha": "2026-12-07",
+            "motivo": "recálculo: ATR=23.60, resistencia=305.29",
+            "objetivo": 310.7022
+          }
+        ],
+        "id": 322,
+        "objetivo": 310.7022,
+        "objetivo_inicial": 311.5178,
+        "portafolio": "B",
+        "proba": 0.8355,
+        "score_fundamental": 62.0,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "CIEN"
       }
     ]
   },
   "ultima_ejecucion": {
     "postcierre": {
-      "cuando": "2026-12-04T18:01:05.441224-05:00",
-      "run": "47438058323",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47438058323"
+      "cuando": "2026-12-07T23:14:00.353942-05:00",
+      "run": "47984774601",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47984774601"
     },
     "preapertura": {
       "cuando": "2026-12-07T08:45:54.242100-05:00",
@@ -905,6 +957,6 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/47784201400"
     }
   },
-  "ultima_postcierre": "2026-12-04",
+  "ultima_postcierre": "2026-12-07",
   "ultima_preapertura": "2026-12-07"
 }
