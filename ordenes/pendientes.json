@@ -1,7 +1,7 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-07T08:46:29.509120-05:00",
+  "generado": "2026-12-07T23:14:40.880239-05:00",
   "ordenes": [
     {
       "acciones": 5,
@@ -44,6 +44,34 @@
       "stop": 133.68,
       "ticker": "MRVL",
       "tipo": "compra"
+    },
+    {
+      "acciones": 57,
+      "cartera": "A",
+      "fecha_limite": "2026-12-08",
+      "id": "2026-12-08|A|SMCI|venta_tiempo",
+      "id_operacion": 285,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-08",
+      "stop": null,
+      "ticker": "SMCI",
+      "tipo": "venta_tiempo"
+    },
+    {
+      "acciones": 7,
+      "cartera": "A",
+      "fecha_limite": "2026-12-08",
+      "id": "2026-12-08|A|VRT|venta_tiempo",
+      "id_operacion": 289,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-08",
+      "stop": null,
+      "ticker": "VRT",
+      "tipo": "venta_tiempo"
     }
   ],
   "sesion": "2026-12-07"
