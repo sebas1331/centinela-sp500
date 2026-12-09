@@ -190,3 +190,9 @@ SMCI | dd=81.2% | prob=0.892 | ENTRADA DESCARTADA: ya hay posición abierta en C
 MU | dd=46.0% | prob=0.868 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 TER | dd=54.5% | prob=0.868 | ENTRADA SOLO EN CARTERA B: ya hay posición abierta en Cartera A.
 DECIDIDAS PARA ENTRAR HOY (3): ['BE', 'FLEX', 'TER']
+
+===== escaneo postcierre 2026-12-08 20:15:43 ET =====
+POST-CIERRE 2026-12-08
+entradas ejecutadas: []
+cambios de objetivo: 0
+cierres: []
