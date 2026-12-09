@@ -1,36 +1,8 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-08T08:46:46.004915-05:00",
+  "generado": "2026-12-08T20:16:27.964972-05:00",
   "ordenes": [
-    {
-      "acciones": 57,
-      "cartera": "A",
-      "fecha_limite": "2026-12-08",
-      "id": "2026-12-08|A|SMCI|venta_tiempo",
-      "id_operacion": 285,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-08",
-      "stop": null,
-      "ticker": "SMCI",
-      "tipo": "venta_tiempo"
-    },
-    {
-      "acciones": 7,
-      "cartera": "A",
-      "fecha_limite": "2026-12-08",
-      "id": "2026-12-08|A|VRT|venta_tiempo",
-      "id_operacion": 289,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-08",
-      "stop": null,
-      "ticker": "VRT",
-      "tipo": "venta_tiempo"
-    },
     {
       "acciones": 6,
       "cartera": "A",
@@ -44,6 +16,34 @@
       "stop": 171.84,
       "ticker": "BE",
       "tipo": "compra"
+    },
+    {
+      "acciones": 4,
+      "cartera": "A",
+      "fecha_limite": "2026-12-09",
+      "id": "2026-12-09|A|DELL|venta_tiempo",
+      "id_operacion": 293,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-09",
+      "stop": null,
+      "ticker": "DELL",
+      "tipo": "venta_tiempo"
+    },
+    {
+      "acciones": 3,
+      "cartera": "A",
+      "fecha_limite": "2026-12-09",
+      "id": "2026-12-09|A|AMD|venta_tiempo",
+      "id_operacion": 294,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-09",
+      "stop": null,
+      "ticker": "AMD",
+      "tipo": "venta_tiempo"
     }
   ],
   "sesion": "2026-12-08"
