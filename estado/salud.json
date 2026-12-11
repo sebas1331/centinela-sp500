@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T15:08:43.525646-05:00",
+  "actualizado": "2026-12-11T15:12:56.152905-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-11T02:30:21.987044-05:00",
@@ -23,11 +23,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48778098379"
     },
     "preapertura": {
-      "cuando": "2026-12-11T14:20:16.455491-05:00",
+      "cuando": "2026-12-11T15:12:56.152905-05:00",
       "detalle": "",
       "resultado": "fallo:job-en-rojo (fallo:ventana-perdida)",
-      "run": "48856895783",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48856895783"
+      "run": "48866235343",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48866235343"
     },
     "reconcilia": {
       "cuando": "2026-12-08T20:18:17.994881-05:00",
