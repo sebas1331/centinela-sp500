@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T18:47:30.641613-05:00",
+  "actualizado": "2026-12-11T19:25:08.697653-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-11T02:30:21.987044-05:00",
@@ -51,11 +51,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48764226768"
     },
     "vigilante": {
-      "cuando": "2026-12-11T02:16:49.133014-05:00",
-      "detalle": "El post-cierre de 2026-12-09 no está procesado (estado.json va por 2026-12-08). Esa sesión no tiene entradas ejecutadas ni salidas evaluadas.",
+      "cuando": "2026-12-11T19:25:08.697653-05:00",
+      "detalle": "La pre-apertura de 2026-12-10 no está procesada (estado.json va por 2026-12-09). Se perdió la ventana de decisión de esa sesión.",
       "resultado": "fallo:job-en-rojo (fallo:4-problemas)",
-      "run": "48734887414",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48734887414"
+      "run": "48905447125",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48905447125"
     },
     "vigilante_precios": {
       "cuando": "2026-12-11T16:00:52.905562-05:00",
