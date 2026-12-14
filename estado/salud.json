@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T14:29:07.749147-05:00",
+  "actualizado": "2026-12-14T14:46:43.095760-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-12T02:26:55.639040-05:00",
@@ -58,11 +58,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49218203452"
     },
     "vigilante_precios": {
-      "cuando": "2026-12-14T14:29:07.749147-05:00",
-      "detalle": "13:42 terminó con código 1; 13:42 terminó con código 1; 13:43 terminó con código 1; 13:44 terminó con código 1; 13:45 terminó con código 1; 13:47 terminó con código 1; 13:48 terminó con código 1; 13:49 terminó con código 1; 13:51 terminó con código 1; 13:52 terminó con código 1; 13:54 terminó con có",
+      "cuando": "2026-12-14T14:46:43.095760-05:00",
+      "detalle": "13:59 terminó con código 1; 14:00 terminó con código 1; 14:01 terminó con código 1; 14:02 terminó con código 1; 14:03 terminó con código 1; 14:04 terminó con código 1; 14:05 terminó con código 1; 14:07 terminó con código 1; 14:08 terminó con código 1; 14:10 terminó con código 1; 14:11 terminó con có",
       "resultado": "fallo:31-reinicio(s)",
-      "run": "49359197740",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49359197740"
+      "run": "49366610037",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49366610037"
     }
   }
 }
