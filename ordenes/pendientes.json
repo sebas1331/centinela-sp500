@@ -1,36 +1,7 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-09T08:47:00.554067-05:00",
-  "ordenes": [
-    {
-      "acciones": 4,
-      "cartera": "A",
-      "fecha_limite": "2026-12-09",
-      "id": "2026-12-09|A|DELL|venta_tiempo",
-      "id_operacion": 293,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-09",
-      "stop": null,
-      "ticker": "DELL",
-      "tipo": "venta_tiempo"
-    },
-    {
-      "acciones": 3,
-      "cartera": "A",
-      "fecha_limite": "2026-12-09",
-      "id": "2026-12-09|A|AMD|venta_tiempo",
-      "id_operacion": 294,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-09",
-      "stop": null,
-      "ticker": "AMD",
-      "tipo": "venta_tiempo"
-    }
-  ],
-  "sesion": "2026-12-09"
+  "generado": "2026-12-15T08:46:56.121753-05:00",
+  "ordenes": [],
+  "sesion": "2026-12-15"
 }
