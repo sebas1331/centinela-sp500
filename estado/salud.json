@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T14:09:43.695854-05:00",
+  "actualizado": "2026-12-16T14:10:32.955816-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-16T02:18:38.884071-05:00",
@@ -23,11 +23,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49771878541"
     },
     "preapertura": {
-      "cuando": "2026-12-16T13:48:19.169938-05:00",
+      "cuando": "2026-12-16T14:10:32.955816-05:00",
       "detalle": "",
       "resultado": "omitido:ya-procesado",
-      "run": "49876140834",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49876140834"
+      "run": "49880783141",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49880783141"
     },
     "reconcilia": {
       "cuando": "2026-12-08T20:18:17.994881-05:00",
