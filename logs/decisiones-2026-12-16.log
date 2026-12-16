@@ -1,0 +1,207 @@
+
+===== escaneo preapertura 2026-12-16 08:46:01 ET =====
+RESUMEN: universo=503 drawdown>=30%=199 con_senal=26
+AOS | dd=31.1% | prob=0.463 < umbral -> SIN SEÑAL
+ACN | dd=41.1% | prob=0.603 < umbral -> SIN SEÑAL
+ADBE | dd=71.7% | prob=0.623 < umbral -> SIN SEÑAL
+AMD | dd=36.9% | prob=0.862 | ENTRAR | score_fund=67.4 | sent=0.0 | obj_analista=643.1306
+AKAM | dd=68.5% | prob=0.720 < umbral -> SIN SEÑAL
+ALB | dd=75.8% | prob=0.623 < umbral -> SIN SEÑAL
+ARE | dd=78.4% | prob=0.623 < umbral -> SIN SEÑAL
+ALGN | dd=80.9% | prob=0.557 < umbral -> SIN SEÑAL
+GOOGL | dd=35.7% | prob=0.575 < umbral -> SIN SEÑAL
+GOOG | dd=35.9% | prob=0.575 < umbral -> SIN SEÑAL
+AIG | dd=94.0% | prob=0.399 < umbral -> SIN SEÑAL
+APH | SERIE ROTA: el 2026-08-27 cayó de 161.34 a 80.69 (×0.5001). Parece una acción corporativa sin ajustar, no un movimiento de mercado: el drawdown y el ATR que saldrían de esta serie no son reales. Fuera del universo hasta que el salto salga de la ventana.
+APA | dd=64.2% | prob=0.603 < umbral -> SIN SEÑAL
+APO | dd=42.8% | prob=0.591 < umbral -> SIN SEÑAL
+AMAT | dd=60.8% | prob=0.822 | ENTRAR | score_fund=86.6 | sent=0.0 | obj_analista=549.54285
+APP | dd=42.0% | prob=0.733 < umbral -> SIN SEÑAL
+APTV | dd=81.1% | prob=0.591 < umbral -> SIN SEÑAL
+ADM | dd=31.2% | prob=0.514 < umbral -> SIN SEÑAL
+ARES | dd=35.5% | prob=0.561 < umbral -> SIN SEÑAL
+ADSK | dd=37.0% | prob=0.591 < umbral -> SIN SEÑAL
+AZO | dd=32.7% | prob=0.463 < umbral -> SIN SEÑAL
+AXON | dd=55.8% | prob=0.733 < umbral -> SIN SEÑAL
+BKR | dd=37.8% | prob=0.575 < umbral -> SIN SEÑAL
+BALL | dd=34.7% | prob=0.422 < umbral -> SIN SEÑAL
+BAC | dd=32.2% | prob=0.463 < umbral -> SIN SEÑAL
+BAX | dd=69.8% | prob=0.518 < umbral -> SIN SEÑAL
+BIIB | dd=38.7% | prob=0.557 < umbral -> SIN SEÑAL
+BX | dd=43.1% | prob=0.575 < umbral -> SIN SEÑAL
+XYZ | dd=75.0% | prob=0.623 < umbral -> SIN SEÑAL
+BE | dd=49.3% | prob=0.903 | ENTRAR | score_fund=59.5 | sent=0.0 | obj_analista=278.73077
+BA | dd=65.5% | prob=0.557 < umbral -> SIN SEÑAL
+BKNG | dd=36.7% | prob=0.591 < umbral -> SIN SEÑAL
+BSX | dd=58.3% | prob=0.557 < umbral -> SIN SEÑAL
+BRO | dd=41.8% | prob=0.422 < umbral -> SIN SEÑAL
+BF.B | dd=62.2% | prob=0.514 < umbral -> SIN SEÑAL
+BG | dd=36.0% | prob=0.557 < umbral -> SIN SEÑAL
+BXP | dd=41.8% | prob=0.422 < umbral -> SIN SEÑAL
+CHRW | dd=35.2% | prob=0.591 < umbral -> SIN SEÑAL
+CPT | dd=36.4% | prob=0.315 < umbral -> SIN SEÑAL
+COF | dd=36.3% | prob=0.557 < umbral -> SIN SEÑAL
+CCL | dd=57.2% | prob=0.518 < umbral -> SIN SEÑAL
+CARR | dd=39.2% | prob=0.557 < umbral -> SIN SEÑAL
+CAT | dd=50.8% | prob=0.623 < umbral -> SIN SEÑAL
+CDW | dd=33.0% | prob=0.603 < umbral -> SIN SEÑAL
+CNC | dd=40.2% | prob=0.623 < umbral -> SIN SEÑAL
+CRL | dd=30.2% | prob=0.591 < umbral -> SIN SEÑAL
+CHTR | dd=79.0% | prob=0.706 < umbral -> SIN SEÑAL
+CMG | dd=46.4% | prob=0.561 < umbral -> SIN SEÑAL
+CIEN | dd=76.7% | prob=0.892 | ENTRAR | score_fund=68.3 | sent=0.0 | obj_analista=376.3745
+CI | dd=30.3% | prob=0.463 < umbral -> SIN SEÑAL
+C | dd=72.5% | prob=0.536 < umbral -> SIN SEÑAL
+CLX | dd=44.6% | prob=0.422 < umbral -> SIN SEÑAL
+CTSH | dd=32.9% | prob=0.591 < umbral -> SIN SEÑAL
+COHR | dd=42.9% | prob=0.892 | ENTRAR | score_fund=60.2 | sent=0.0 | obj_analista=368.96008
+COIN | dd=79.7% | prob=0.862 | ENTRAR (EXCEPCIONAL: entra pese a deterioro) | score_fund=23.5 | sent=0.0 | obj_analista=175.276
+CMCSA | dd=47.6% | prob=0.557 < umbral -> SIN SEÑAL
+FIX | dd=46.7% | prob=0.733 < umbral -> SIN SEÑAL
+STZ | dd=45.7% | prob=0.399 < umbral -> SIN SEÑAL
+CEG | dd=41.1% | prob=0.637 < umbral -> SIN SEÑAL
+COO | dd=49.7% | prob=0.514 < umbral -> SIN SEÑAL
+CPRT | dd=49.2% | prob=0.514 < umbral -> SIN SEÑAL
+GLW | dd=63.5% | prob=0.778 | ENTRAR | score_fund=66.2 | sent=0.0 | obj_analista=169.94444
+CSGP | dd=70.2% | prob=0.646 < umbral -> SIN SEÑAL
+CRH | dd=35.3% | prob=0.575 < umbral -> SIN SEÑAL
+CCI | dd=48.7% | prob=0.422 < umbral -> SIN SEÑAL
+CMI | dd=42.6% | prob=0.557 < umbral -> SIN SEÑAL
+DDOG | dd=37.8% | prob=0.822 | ENTRAR | score_fund=36.5 | sent=0.0 | obj_analista=268.23645
+DVA | dd=36.4% | prob=0.557 < umbral -> SIN SEÑAL
+DECK | dd=67.4% | prob=0.575 < umbral -> SIN SEÑAL
+DELL | dd=49.9% | prob=0.903 | ENTRAR | score_fund=72.3 | sent=0.0 | obj_analista=477.24
+DVN | dd=50.2% | prob=0.557 < umbral -> SIN SEÑAL
+DXCM | dd=53.4% | prob=0.591 < umbral -> SIN SEÑAL
+DG | dd=43.6% | prob=0.514 < umbral -> SIN SEÑAL
+DPZ | dd=32.2% | prob=0.344 < umbral -> SIN SEÑAL
+DASH | dd=41.2% | prob=0.637 < umbral -> SIN SEÑAL
+DOW | dd=55.7% | prob=0.575 < umbral -> SIN SEÑAL
+DHI | dd=31.3% | prob=0.557 < umbral -> SIN SEÑAL
+ETN | dd=35.9% | prob=0.637 < umbral -> SIN SEÑAL
+ECHO | dd=35.7% | prob=0.623 < umbral -> SIN SEÑAL
+ELV | dd=34.9% | prob=0.557 < umbral -> SIN SEÑAL
+EME | dd=32.9% | prob=0.575 < umbral -> SIN SEÑAL
+EQT | dd=31.8% | prob=0.518 < umbral -> SIN SEÑAL
+EFX | dd=45.4% | prob=0.557 < umbral -> SIN SEÑAL
+ERIE | dd=52.4% | prob=0.514 < umbral -> SIN SEÑAL
+EL | dd=69.6% | prob=0.557 < umbral -> SIN SEÑAL
+P | dd=31.3% | prob=0.798 | ENTRAR | score_fund=61.0 | sent=0.0 | obj_analista=150.72221
+EXE | dd=35.6% | prob=0.454 < umbral -> SIN SEÑAL
+EXPE | dd=33.0% | prob=0.669 < umbral -> SIN SEÑAL
+FDS | dd=40.3% | prob=0.575 < umbral -> SIN SEÑAL
+FICO | dd=74.6% | prob=0.646 < umbral -> SIN SEÑAL
+FIS | dd=83.2% | prob=0.637 < umbral -> SIN SEÑAL
+FSLR | dd=56.9% | prob=0.733 < umbral -> SIN SEÑAL
+FISV | dd=80.4% | prob=0.623 < umbral -> SIN SEÑAL
+FLEX | dd=55.2% | prob=0.835 | ENTRAR | score_fund=62.3 | sent=0.0 | obj_analista=142.45454
+F | dd=41.0% | prob=0.557 < umbral -> SIN SEÑAL
+FCX | dd=40.4% | prob=0.669 < umbral -> SIN SEÑAL
+IT | dd=71.1% | prob=0.623 < umbral -> SIN SEÑAL
+GEV | dd=41.0% | prob=0.733 < umbral -> SIN SEÑAL
+GNRC | dd=60.9% | prob=0.646 < umbral -> SIN SEÑAL
+GIS | dd=61.0% | prob=0.557 < umbral -> SIN SEÑAL
+GPC | dd=32.7% | prob=0.575 < umbral -> SIN SEÑAL
+GPN | dd=59.5% | prob=0.591 < umbral -> SIN SEÑAL
+GDDY | dd=53.5% | prob=0.603 < umbral -> SIN SEÑAL
+GS | dd=32.9% | prob=0.557 < umbral -> SIN SEÑAL
+HAL | dd=54.5% | prob=0.591 < umbral -> SIN SEÑAL
+HSY | dd=31.4% | prob=0.518 < umbral -> SIN SEÑAL
+HPE | dd=42.0% | prob=0.835 | ENTRAR | score_fund=77.2 | sent=0.0 | obj_analista=64.39238
+HRL | dd=60.3% | prob=0.557 < umbral -> SIN SEÑAL
+HBAN | dd=33.8% | prob=0.557 < umbral -> SIN SEÑAL
+HII | dd=34.9% | prob=0.463 < umbral -> SIN SEÑAL
+ILMN | dd=61.0% | prob=0.717 < umbral -> SIN SEÑAL
+PODD | dd=60.2% | prob=0.591 < umbral -> SIN SEÑAL
+INTC | dd=63.9% | prob=0.835 | ENTRAR (EXCEPCIONAL: entra pese a deterioro) | score_fund=34.6 | sent=0.0 | obj_analista=88.2381
+IFF | dd=42.3% | prob=0.422 < umbral -> SIN SEÑAL
+IP | dd=47.5% | prob=0.646 < umbral -> SIN SEÑAL
+INTU | dd=66.1% | prob=0.637 < umbral -> SIN SEÑAL
+ISRG | dd=34.8% | prob=0.557 < umbral -> SIN SEÑAL
+INVH | dd=30.4% | prob=0.310 < umbral -> SIN SEÑAL
+JBL | dd=44.6% | prob=0.637 < umbral -> SIN SEÑAL
+KKR | dd=49.6% | prob=0.575 < umbral -> SIN SEÑAL
+KLAC | dd=56.8% | prob=0.755 | ENTRAR | score_fund=84.2 | sent=0.0 | obj_analista=210.0
+KHC | dd=62.3% | prob=0.557 < umbral -> SIN SEÑAL
+LHX | dd=30.3% | prob=0.359 < umbral -> SIN SEÑAL
+LRCX | dd=60.9% | prob=0.835 | ENTRAR | score_fund=88.7 | sent=0.0 | obj_analista=344.4
+LVS | dd=61.1% | prob=0.518 < umbral -> SIN SEÑAL
+LDOS | dd=33.9% | prob=0.557 < umbral -> SIN SEÑAL
+LEN | dd=60.5% | prob=0.591 < umbral -> SIN SEÑAL
+LII | dd=48.5% | prob=0.561 < umbral -> SIN SEÑAL
+LULU | dd=82.5% | prob=0.646 < umbral -> SIN SEÑAL
+LITE | dd=48.8% | prob=0.892 | ENTRAR (EXCEPCIONAL: entra pese a deterioro) | score_fund=57.5 | sent=0.0 | obj_analista=1027.074
+LYB | dd=49.1% | prob=0.595 < umbral -> SIN SEÑAL
+MPC | dd=32.1% | prob=0.603 < umbral -> SIN SEÑAL
+MRVL | dd=54.8% | prob=0.862 | ENTRAR | score_fund=51.5 | sent=0.0 | obj_analista=254.8569
+MKC | dd=50.3% | prob=0.518 < umbral -> SIN SEÑAL
+MGM | dd=65.6% | prob=0.518 < umbral -> SIN SEÑAL
+MCHP | dd=46.1% | prob=0.733 < umbral -> SIN SEÑAL
+MU | dd=40.8% | prob=0.835 | ENTRAR | score_fund=96.2 | sent=0.0 | obj_analista=1394.5778
+MAA | dd=39.6% | prob=0.315 < umbral -> SIN SEÑAL
+MRNA | SERIE ROTA: el 2026-08-19 subió de 62.96 a 174.38 (×2.7697). Parece una acción corporativa sin ajustar, no un movimiento de mercado: el drawdown y el ATR que saldrían de esta serie no son reales. Fuera del universo hasta que el salto salga de la ventana.
+MNST | SERIE ROTA: el 2026-08-10 cayó de 90.36 a 45.72 (×0.5059). Parece una acción corporativa sin ajustar, no un movimiento de mercado: el drawdown y el ATR que saldrían de esta serie no son reales. Fuera del universo hasta que el salto salga de la ventana.
+MS | dd=31.9% | prob=0.557 < umbral -> SIN SEÑAL
+MOS | dd=82.3% | prob=0.603 < umbral -> SIN SEÑAL
+NFLX | dd=56.3% | prob=0.561 < umbral -> SIN SEÑAL
+NKE | dd=79.5% | prob=0.561 < umbral -> SIN SEÑAL
+NCLH | dd=72.4% | prob=0.591 < umbral -> SIN SEÑAL
+NRG | dd=46.7% | prob=0.623 < umbral -> SIN SEÑAL
+NVDA | dd=51.0% | prob=0.822 | ENTRAR | score_fund=93.8 | sent=0.0 | obj_analista=232.0731
+NVR | dd=50.4% | prob=0.575 < umbral -> SIN SEÑAL
+OXY | dd=34.3% | prob=0.518 < umbral -> SIN SEÑAL
+ODFL | dd=35.2% | prob=0.557 < umbral -> SIN SEÑAL
+ON | dd=55.1% | prob=0.733 < umbral -> SIN SEÑAL
+ORCL | dd=68.3% | prob=0.755 | ENTRAR | score_fund=71.6 | sent=0.0 | obj_analista=208.484
+OTIS | dd=33.9% | prob=0.399 < umbral -> SIN SEÑAL
+PAYX | dd=31.3% | prob=0.463 < umbral -> SIN SEÑAL
+PYPL | dd=82.7% | prob=0.518 < umbral -> SIN SEÑAL
+PNR | dd=42.2% | prob=0.463 < umbral -> SIN SEÑAL
+PFE | dd=44.3% | prob=0.422 < umbral -> SIN SEÑAL
+PCG | dd=78.8% | prob=0.422 < umbral -> SIN SEÑAL
+PPG | dd=30.8% | prob=0.463 < umbral -> SIN SEÑAL
+Q | dd=42.1% | prob=0.717 < umbral -> SIN SEÑAL
+QCOM | dd=43.6% | prob=0.710 < umbral -> SIN SEÑAL
+RDDT | dd=66.1% | prob=0.733 < umbral -> SIN SEÑAL
+HOOD | dd=58.4% | prob=0.778 | ENTRAR | score_fund=65.4 | sent=0.0 | obj_analista=119.29258
+ROL | dd=44.4% | prob=0.463 < umbral -> SIN SEÑAL
+CRM | dd=55.8% | prob=0.649 < umbral -> SIN SEÑAL
+SNDK | SERIE ROTA: el 2026-11-11 cayó de 859.99 a 122.21 (×0.1421). Parece una acción corporativa sin ajustar, no un movimiento de mercado: el drawdown y el ATR que saldrían de esta serie no son reales. Fuera del universo hasta que el salto salga de la ventana.
+SBAC | dd=50.0% | prob=0.463 < umbral -> SIN SEÑAL
+SLB | dd=51.1% | prob=0.575 < umbral -> SIN SEÑAL
+STX | dd=55.4% | prob=0.862 | ENTRAR | score_fund=87.6 | sent=0.0 | obj_analista=975.875
+NOW | dd=67.8% | prob=0.733 < umbral -> SIN SEÑAL
+SKYD | dd=91.3% | prob=0.717 < umbral -> SIN SEÑAL
+SWKS | dd=56.6% | prob=0.720 < umbral -> SIN SEÑAL
+SW | dd=30.8% | prob=0.623 < umbral -> SIN SEÑAL
+SWK | dd=49.1% | prob=0.575 < umbral -> SIN SEÑAL
+SMCI | dd=82.8% | prob=0.892 | ENTRAR | score_fund=75.8 | sent=0.0 | obj_analista=43.6
+SYF | dd=32.6% | prob=0.557 < umbral -> SIN SEÑAL
+SNPS | dd=31.4% | prob=0.591 < umbral -> SIN SEÑAL
+TMUS | dd=42.4% | prob=0.518 < umbral -> SIN SEÑAL
+TROW | dd=48.9% | prob=0.518 < umbral -> SIN SEÑAL
+TGT | dd=31.6% | prob=0.557 < umbral -> SIN SEÑAL
+TER | dd=55.3% | prob=0.835 | ENTRAR | score_fund=86.9 | sent=0.0 | obj_analista=383.0625
+TPL | dd=56.1% | prob=0.649 < umbral -> SIN SEÑAL
+TSCO | dd=45.3% | prob=0.557 < umbral -> SIN SEÑAL
+TRMB | dd=46.5% | prob=0.518 < umbral -> SIN SEÑAL
+TWLO | dd=61.4% | prob=0.733 < umbral -> SIN SEÑAL
+TYL | dd=39.8% | prob=0.463 < umbral -> SIN SEÑAL
+UBER | dd=43.5% | prob=0.561 < umbral -> SIN SEÑAL
+UPS | dd=43.1% | prob=0.422 < umbral -> SIN SEÑAL
+UNH | dd=44.2% | prob=0.557 < umbral -> SIN SEÑAL
+VRSK | dd=35.1% | prob=0.514 < umbral -> SIN SEÑAL
+VRT | dd=55.7% | prob=0.835 | ENTRAR | score_fund=88.1 | sent=0.0 | obj_analista=315.586
+VTRS | dd=69.2% | prob=0.463 < umbral -> SIN SEÑAL
+VST | dd=40.9% | prob=0.637 < umbral -> SIN SEÑAL
+DIS | dd=34.1% | prob=0.315 < umbral -> SIN SEÑAL
+WDC | dd=60.8% | prob=0.835 | ENTRAR | score_fund=93.1 | sent=0.0 | obj_analista=569.5
+WY | dd=46.8% | prob=0.509 < umbral -> SIN SEÑAL
+WSM | dd=35.7% | prob=0.603 < umbral -> SIN SEÑAL
+WDAY | dd=48.2% | prob=0.623 < umbral -> SIN SEÑAL
+WYNN | dd=60.5% | prob=0.557 < umbral -> SIN SEÑAL
+XYL | dd=39.5% | prob=0.463 < umbral -> SIN SEÑAL
+ZBRA | dd=50.9% | prob=0.575 < umbral -> SIN SEÑAL
+ZBH | dd=37.5% | prob=0.463 < umbral -> SIN SEÑAL
+ZTS | dd=67.1% | prob=0.557 < umbral -> SIN SEÑAL
+DECIDIDAS PARA ENTRAR HOY (0): []
