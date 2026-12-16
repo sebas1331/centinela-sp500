@@ -205,3 +205,9 @@ ZBRA | dd=50.9% | prob=0.575 < umbral -> SIN SEÑAL
 ZBH | dd=37.5% | prob=0.463 < umbral -> SIN SEÑAL
 ZTS | dd=67.1% | prob=0.557 < umbral -> SIN SEÑAL
 DECIDIDAS PARA ENTRAR HOY (0): []
+
+===== escaneo postcierre 2026-12-16 18:00:56 ET =====
+POST-CIERRE 2026-12-16
+entradas ejecutadas: ['BE']
+cambios de objetivo: 7
+cierres: [('SMCI', 'A', 'tiempo', -0.0303), ('VRT', 'A', 'tiempo', 0.0113), ('DELL', 'A', 'tiempo', 0.206), ('AMD', 'A', 'tiempo', 0.187), ('LITE', 'A', 'tiempo', 0.2247), ('CIEN', 'A', 'tiempo', 0.1088), ('MU', 'A', 'tiempo', 0.2721), ('STX', 'A', 'tiempo', 0.1483), ('FLEX', 'A', 'tiempo', 0.1326), ('TER', 'A', 'tiempo', 0.0384), ('WDC', 'A', 'tiempo', 0.119), ('HPE', 'A', 'tiempo', 0.0259), ('INTC', 'A', 'stop', -0.12), ('LRCX', 'A', 'tiempo', -0.0827), ('STX', 'B', 'tiempo', 0.132), ('MU', 'B', 'tiempo', 0.1978), ('SMCI', 'B', 'tiempo', -0.0495), ('WDC', 'B', 'tiempo', 0.119), ('HPE', 'B', 'tiempo', 0.0259), ('BE', 'B', 'tiempo', -0.1714), ('DELL', 'B', 'tiempo', -0.117), ('MRVL', 'B', 'tiempo', 0.0188), ('FLEX', 'B', 'objetivo', 0.1839)]
