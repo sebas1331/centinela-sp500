@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-16T01:25:19.803727-05:00",
+  "actualizado": "2026-12-16T01:55:34.917003-05:00",
   "runs": {
     "apertura": {
-      "cuando": "2026-12-12T02:26:55.639040-05:00",
+      "cuando": "2026-12-16T01:55:34.917003-05:00",
       "detalle": "",
       "resultado": "ok",
-      "run": "48946882499",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/48946882499"
+      "run": "49738953482",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49738953482"
     },
     "compras": {
       "cuando": "2026-12-15T09:46:34.662643-05:00",
