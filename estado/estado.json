@@ -1,7 +1,85 @@
 {
-  "actualizado": "2026-12-16T18:00:56.222568-05:00",
+  "actualizado": "2026-12-17T08:45:57.932671-05:00",
   "contador_grupo": 207,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 17.819,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-17",
+      "notas": "prob=0.903 score_fund=59.5 sent=0.0 (n=0)",
+      "proba": 0.9026,
+      "resistencia": 234.15,
+      "score_fundamental": 59.5,
+      "sector": "Industrials",
+      "target_analista": 278.73077,
+      "ticker": "BE",
+      "timestamp_escaneo": "2026-12-17T08:45:05.001356-05:00"
+    },
+    {
+      "atr": 29.036,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-17",
+      "notas": "prob=0.903 score_fund=71.5 sent=0.0 (n=0)",
+      "proba": 0.9026,
+      "resistencia": 387.49,
+      "score_fundamental": 71.5,
+      "sector": "Information Technology",
+      "target_analista": 477.24,
+      "ticker": "DELL",
+      "timestamp_escaneo": "2026-12-17T08:45:05.001356-05:00"
+    },
+    {
+      "atr": 36.2596,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-17",
+      "notas": "prob=0.862 score_fund=67.4 sent=0.0 (n=0)",
+      "proba": 0.8624,
+      "resistencia": 555.01,
+      "score_fundamental": 67.4,
+      "sector": "Information Technology",
+      "target_analista": 643.1306,
+      "ticker": "AMD",
+      "timestamp_escaneo": "2026-12-17T08:45:05.001356-05:00"
+    },
+    {
+      "atr": 23.071,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-17",
+      "notas": "prob=0.862 score_fund=66.9 sent=0.0 (n=0)",
+      "proba": 0.8624,
+      "resistencia": 303.25,
+      "score_fundamental": 66.9,
+      "sector": "Information Technology",
+      "target_analista": 375.11856,
+      "ticker": "CIEN",
+      "timestamp_escaneo": "2026-12-17T08:45:05.001356-05:00"
+    },
+    {
+      "atr": 51.5257,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-17",
+      "notas": "prob=0.862 score_fund=57.2 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.8624,
+      "resistencia": 636.51,
+      "score_fundamental": 57.2,
+      "sector": "Information Technology",
+      "target_analista": 1027.074,
+      "ticker": "LITE",
+      "timestamp_escaneo": "2026-12-17T08:45:05.001356-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -272,11 +350,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49922086939"
     },
     "preapertura": {
-      "cuando": "2026-12-16T08:46:01.182774-05:00",
-      "run": "49790461547",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/49790461547"
+      "cuando": "2026-12-17T08:45:57.932649-05:00",
+      "run": "50009036169",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50009036169"
     }
   },
   "ultima_postcierre": "2026-12-16",
-  "ultima_preapertura": "2026-12-16"
+  "ultima_preapertura": "2026-12-17"
 }
