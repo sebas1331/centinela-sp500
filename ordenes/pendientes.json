@@ -1,7 +1,7 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-17T08:46:26.601912-05:00",
+  "generado": "2026-12-17T18:01:20.775936-05:00",
   "ordenes": [
     {
       "acciones": 4,
@@ -58,6 +58,20 @@
       "stop": 554.79,
       "ticker": "LITE",
       "tipo": "compra"
+    },
+    {
+      "acciones": 14,
+      "cartera": "A",
+      "fecha_limite": "2026-12-18",
+      "id": "2026-12-18|A|COIN|venta_tiempo",
+      "id_operacion": 319,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-18",
+      "stop": null,
+      "ticker": "COIN",
+      "tipo": "venta_tiempo"
     }
   ],
   "sesion": "2026-12-17"
