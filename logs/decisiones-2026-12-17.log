@@ -211,3 +211,9 @@ COIN | dd=80.5% | prob=0.892 | ENTRADA DESCARTADA: ya hay posición abierta en C
 CIEN | dd=73.6% | prob=0.862 | ENTRADA SOLO EN CARTERA A: ya hay posición abierta en Cartera B.
 LITE | dd=44.8% | prob=0.862 | ENTRADA SOLO EN CARTERA A: ya hay posición abierta en Cartera B.
 DECIDIDAS PARA ENTRAR HOY (5): ['BE', 'DELL', 'AMD', 'CIEN', 'LITE']
+
+===== escaneo postcierre 2026-12-17 18:00:38 ET =====
+POST-CIERRE 2026-12-17
+entradas ejecutadas: ['DELL', 'AMD', 'CIEN', 'LITE']
+cambios de objetivo: 9
+cierres: [('COHR', 'A', 'objetivo', 0.2194), ('MRVL', 'A', 'objetivo', 0.1746), ('LITE', 'B', 'objetivo', 0.2109), ('COHR', 'B', 'objetivo', 0.2194)]
