@@ -1,7 +1,64 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-16T18:01:26.204643-05:00",
-  "ordenes": [],
-  "sesion": "2026-12-16"
+  "generado": "2026-12-17T08:46:26.601912-05:00",
+  "ordenes": [
+    {
+      "acciones": 4,
+      "cartera": "A",
+      "fecha_limite": "2026-12-31",
+      "id": "2026-12-17|A|DELL|compra",
+      "id_operacion": null,
+      "objetivo": 477.24,
+      "precio_simulador": null,
+      "referencia": 322.7,
+      "sesion": "2026-12-17",
+      "stop": 283.98,
+      "ticker": "DELL",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 3,
+      "cartera": "A",
+      "fecha_limite": "2026-12-31",
+      "id": "2026-12-17|A|AMD|compra",
+      "id_operacion": null,
+      "objetivo": 643.13,
+      "precio_simulador": null,
+      "referencia": 454.45,
+      "sesion": "2026-12-17",
+      "stop": 399.92,
+      "ticker": "AMD",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 4,
+      "cartera": "A",
+      "fecha_limite": "2026-12-31",
+      "id": "2026-12-17|A|CIEN|compra",
+      "id_operacion": null,
+      "objetivo": 375.12,
+      "precio_simulador": null,
+      "referencia": 279.42,
+      "sesion": "2026-12-17",
+      "stop": 245.89,
+      "ticker": "CIEN",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 2,
+      "cartera": "A",
+      "fecha_limite": "2026-12-31",
+      "id": "2026-12-17|A|LITE|compra",
+      "id_operacion": null,
+      "objetivo": 733.49,
+      "precio_simulador": null,
+      "referencia": 630.44,
+      "sesion": "2026-12-17",
+      "stop": 554.79,
+      "ticker": "LITE",
+      "tipo": "compra"
+    }
+  ],
+  "sesion": "2026-12-17"
 }
