@@ -1,64 +1,8 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-17T18:01:20.775936-05:00",
+  "generado": "2026-12-18T08:46:39.302590-05:00",
   "ordenes": [
-    {
-      "acciones": 4,
-      "cartera": "A",
-      "fecha_limite": "2026-12-31",
-      "id": "2026-12-17|A|DELL|compra",
-      "id_operacion": null,
-      "objetivo": 477.24,
-      "precio_simulador": null,
-      "referencia": 322.7,
-      "sesion": "2026-12-17",
-      "stop": 283.98,
-      "ticker": "DELL",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 3,
-      "cartera": "A",
-      "fecha_limite": "2026-12-31",
-      "id": "2026-12-17|A|AMD|compra",
-      "id_operacion": null,
-      "objetivo": 643.13,
-      "precio_simulador": null,
-      "referencia": 454.45,
-      "sesion": "2026-12-17",
-      "stop": 399.92,
-      "ticker": "AMD",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 4,
-      "cartera": "A",
-      "fecha_limite": "2026-12-31",
-      "id": "2026-12-17|A|CIEN|compra",
-      "id_operacion": null,
-      "objetivo": 375.12,
-      "precio_simulador": null,
-      "referencia": 279.42,
-      "sesion": "2026-12-17",
-      "stop": 245.89,
-      "ticker": "CIEN",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 2,
-      "cartera": "A",
-      "fecha_limite": "2026-12-31",
-      "id": "2026-12-17|A|LITE|compra",
-      "id_operacion": null,
-      "objetivo": 733.49,
-      "precio_simulador": null,
-      "referencia": 630.44,
-      "sesion": "2026-12-17",
-      "stop": 554.79,
-      "ticker": "LITE",
-      "tipo": "compra"
-    },
     {
       "acciones": 14,
       "cartera": "A",
@@ -72,7 +16,63 @@
       "stop": null,
       "ticker": "COIN",
       "tipo": "venta_tiempo"
+    },
+    {
+      "acciones": 4,
+      "cartera": "A",
+      "fecha_limite": "2027-01-04",
+      "id": "2026-12-18|A|COHR|compra",
+      "id_operacion": null,
+      "objetivo": 368.96,
+      "precio_simulador": null,
+      "referencia": 287.37,
+      "sesion": "2026-12-18",
+      "stop": 252.89,
+      "ticker": "COHR",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 7,
+      "cartera": "A",
+      "fecha_limite": "2027-01-04",
+      "id": "2026-12-18|A|MRVL|compra",
+      "id_operacion": null,
+      "objetivo": 202.52,
+      "precio_simulador": null,
+      "referencia": 176.69,
+      "sesion": "2026-12-18",
+      "stop": 155.49,
+      "ticker": "MRVL",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 1,
+      "cartera": "A",
+      "fecha_limite": "2027-01-04",
+      "id": "2026-12-18|A|MU|compra",
+      "id_operacion": null,
+      "objetivo": 984.92,
+      "precio_simulador": null,
+      "referencia": 859.81,
+      "sesion": "2026-12-18",
+      "stop": 756.63,
+      "ticker": "MU",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 2,
+      "cartera": "A",
+      "fecha_limite": "2027-01-04",
+      "id": "2026-12-18|A|STX|compra",
+      "id_operacion": null,
+      "objetivo": 722.04,
+      "precio_simulador": null,
+      "referencia": 630.78,
+      "sesion": "2026-12-18",
+      "stop": 555.09,
+      "ticker": "STX",
+      "tipo": "compra"
     }
   ],
-  "sesion": "2026-12-17"
+  "sesion": "2026-12-18"
 }
