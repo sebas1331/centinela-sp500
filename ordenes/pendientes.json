@@ -1,22 +1,8 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-18T08:46:39.302590-05:00",
+  "generado": "2026-12-18T18:01:46.424801-05:00",
   "ordenes": [
-    {
-      "acciones": 14,
-      "cartera": "A",
-      "fecha_limite": "2026-12-18",
-      "id": "2026-12-18|A|COIN|venta_tiempo",
-      "id_operacion": 319,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-18",
-      "stop": null,
-      "ticker": "COIN",
-      "tipo": "venta_tiempo"
-    },
     {
       "acciones": 4,
       "cartera": "A",
@@ -72,6 +58,20 @@
       "stop": 555.09,
       "ticker": "STX",
       "tipo": "compra"
+    },
+    {
+      "acciones": 6,
+      "cartera": "A",
+      "fecha_limite": "2026-12-21",
+      "id": "2026-12-21|A|BE|venta_tiempo",
+      "id_operacion": 323,
+      "objetivo": null,
+      "precio_simulador": null,
+      "referencia": null,
+      "sesion": "2026-12-21",
+      "stop": null,
+      "ticker": "BE",
+      "tipo": "venta_tiempo"
     }
   ],
   "sesion": "2026-12-18"
