@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-17T18:00:38.629564-05:00",
+  "actualizado": "2026-12-18T08:45:57.064034-05:00",
   "contador_grupo": 212,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 23.1957,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-18",
+      "notas": "prob=0.835 score_fund=60.2 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 289.14,
+      "score_fundamental": 60.2,
+      "sector": "Information Technology",
+      "target_analista": 368.96008,
+      "ticker": "COHR",
+      "timestamp_escaneo": "2026-12-18T08:45:05.001265-05:00"
+    },
+    {
+      "atr": 52.8753,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-18",
+      "notas": "prob=0.835 score_fund=56.8 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.8355,
+      "resistencia": 700.86,
+      "score_fundamental": 56.8,
+      "sector": "Information Technology",
+      "target_analista": 1027.074,
+      "ticker": "LITE",
+      "timestamp_escaneo": "2026-12-18T08:45:05.001265-05:00"
+    },
+    {
+      "atr": 12.9148,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-18",
+      "notas": "prob=0.835 score_fund=51.5 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 176.92,
+      "score_fundamental": 51.5,
+      "sector": "Information Technology",
+      "target_analista": 254.8569,
+      "ticker": "MRVL",
+      "timestamp_escaneo": "2026-12-18T08:45:05.001265-05:00"
+    },
+    {
+      "atr": 62.5533,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-18",
+      "notas": "prob=0.835 score_fund=95.3 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 877.0,
+      "score_fundamental": 95.3,
+      "sector": "Information Technology",
+      "target_analista": 1352.8,
+      "ticker": "MU",
+      "timestamp_escaneo": "2026-12-18T08:45:05.001265-05:00"
+    },
+    {
+      "atr": 45.6281,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-18",
+      "notas": "prob=0.835 score_fund=84.2 sent=0.0 (n=0)",
+      "proba": 0.8355,
+      "resistencia": 634.82,
+      "score_fundamental": 84.2,
+      "sector": "Information Technology",
+      "target_analista": 975.875,
+      "ticker": "STX",
+      "timestamp_escaneo": "2026-12-18T08:45:05.001265-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -366,11 +446,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50140501212"
     },
     "preapertura": {
-      "cuando": "2026-12-17T08:45:57.932649-05:00",
-      "run": "50009036169",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50009036169"
+      "cuando": "2026-12-18T08:45:57.064013-05:00",
+      "run": "50265778518",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50265778518"
     }
   },
   "ultima_postcierre": "2026-12-17",
-  "ultima_preapertura": "2026-12-17"
+  "ultima_preapertura": "2026-12-18"
 }
