@@ -1,117 +1,9 @@
 {
-  "actualizado": "2026-12-21T08:45:55.928764-05:00",
-  "contador_grupo": 217,
-  "entradas_pendientes": [
-    {
-      "atr": 7.3876,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-21",
-      "notas": "prob=0.835 score_fund=23.1 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
-      "proba": 0.8355,
-      "resistencia": 113.62,
-      "score_fundamental": 23.1,
-      "sector": "Financials",
-      "target_analista": 173.36171,
-      "ticker": "COIN",
-      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
-    },
-    {
-      "atr": 18.1831,
-      "carteras": [
-        "A"
-      ],
-      "fecha_decision": "2026-12-21",
-      "notas": "prob=0.812 score_fund=85.4 sent=0.0 (n=0)",
-      "proba": 0.8125,
-      "resistencia": 260.5,
-      "score_fundamental": 85.4,
-      "sector": "Information Technology",
-      "target_analista": 376.8125,
-      "ticker": "TER",
-      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
-    },
-    {
-      "atr": 4.1037,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-21",
-      "notas": "prob=0.778 score_fund=33.6 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
-      "proba": 0.7784,
-      "resistencia": 63.92,
-      "score_fundamental": 33.6,
-      "sector": "Information Technology",
-      "target_analista": 86.80952,
-      "ticker": "INTC",
-      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
-    },
-    {
-      "atr": 1.9116,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-21",
-      "notas": "prob=0.778 score_fund=75.8 sent=0.0 (n=0)",
-      "proba": 0.7784,
-      "resistencia": 26.74,
-      "score_fundamental": 75.8,
-      "sector": "Information Technology",
-      "target_analista": 43.6,
-      "ticker": "SMCI",
-      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
-    },
-    {
-      "atr": 25.758,
-      "carteras": [
-        "A",
-        "B"
-      ],
-      "fecha_decision": "2026-12-21",
-      "notas": "prob=0.778 score_fund=91.1 sent=0.0 (n=0)",
-      "proba": 0.7784,
-      "resistencia": 383.55,
-      "score_fundamental": 91.1,
-      "sector": "Information Technology",
-      "target_analista": 569.5,
-      "ticker": "WDC",
-      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
-    }
-  ],
+  "actualizado": "2026-12-21T18:00:50.031148-05:00",
+  "contador_grupo": 222,
+  "entradas_pendientes": [],
   "posiciones": {
     "A": [
-      {
-        "atr_entrada": 21.5256,
-        "dia_limite": "2026-12-21",
-        "entrada": 196.96,
-        "fecha_entrada": "2026-12-08",
-        "grupo": 205,
-        "historial_objetivos": [
-          {
-            "fecha": "2026-12-08",
-            "motivo": "objetivo inicial",
-            "objetivo": 278.7308
-          },
-          {
-            "fecha": "2026-12-16",
-            "motivo": "recálculo: ATR=17.82, resistencia=234.15",
-            "objetivo": 234.15
-          }
-        ],
-        "id": 323,
-        "objetivo": 234.15,
-        "objetivo_inicial": 278.7308,
-        "portafolio": "A",
-        "proba": 0.9026,
-        "score_fundamental": 59.5,
-        "sector": "Industrials",
-        "stop": 173.3248,
-        "ticker": "BE"
-      },
       {
         "atr_entrada": 29.036,
         "dia_limite": "2026-12-31",
@@ -133,10 +25,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=27.70, resistencia=387.49",
             "objetivo": 393.1475
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=26.80, resistencia=387.49",
+            "objetivo": 391.3566
           }
         ],
         "id": 327,
-        "objetivo": 393.1475,
+        "objetivo": 391.3566,
         "objetivo_inicial": 477.24,
         "portafolio": "A",
         "proba": 0.9026,
@@ -166,10 +63,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=36.65, resistencia=515.64",
             "objetivo": 546.3917
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=35.47, resistencia=515.64",
+            "objetivo": 544.0315
           }
         ],
         "id": 329,
-        "objetivo": 546.3917,
+        "objetivo": 544.0315,
         "objetivo_inicial": 643.1306,
         "portafolio": "A",
         "proba": 0.8624,
@@ -199,10 +101,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=22.08, resistencia=303.25",
             "objetivo": 335.4603
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=21.43, resistencia=303.25",
+            "objetivo": 334.1556
           }
         ],
         "id": 331,
-        "objetivo": 335.4603,
+        "objetivo": 334.1556,
         "objetivo_inicial": 375.1186,
         "portafolio": "A",
         "proba": 0.8624,
@@ -232,10 +139,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=51.40, resistencia=705.30",
             "objetivo": 757.0434
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=49.33, resistencia=705.30",
+            "objetivo": 752.915
           }
         ],
         "id": 332,
-        "objetivo": 757.0434,
+        "objetivo": 752.915,
         "objetivo_inicial": 757.2964,
         "portafolio": "A",
         "proba": 0.8624,
@@ -260,10 +172,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=22.66, resistencia=295.19",
             "objetivo": 325.8192
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=22.00, resistencia=295.19",
+            "objetivo": 324.4907
           }
         ],
         "id": 333,
-        "objetivo": 325.8192,
+        "objetivo": 324.4907,
         "objetivo_inicial": 368.9601,
         "portafolio": "A",
         "proba": 0.8355,
@@ -288,10 +205,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=12.52, resistencia=176.92",
             "objetivo": 197.1725
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=12.01, resistencia=176.92",
+            "objetivo": 196.1505
           }
         ],
         "id": 336,
-        "objetivo": 197.1725,
+        "objetivo": 196.1505,
         "objetivo_inicial": 197.9546,
         "portafolio": "A",
         "proba": 0.8355,
@@ -316,10 +238,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=64.90, resistencia=877.00",
             "objetivo": 927.6232
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=62.13, resistencia=877.00",
+            "objetivo": 922.0716
           }
         ],
         "id": 338,
-        "objetivo": 927.6232,
+        "objetivo": 922.0716,
         "objetivo_inicial": 922.9266,
         "portafolio": "A",
         "proba": 0.8355,
@@ -344,10 +271,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=45.18, resistencia=634.82",
             "objetivo": 710.4736
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=43.34, resistencia=634.82",
+            "objetivo": 706.8046
           }
         ],
         "id": 340,
-        "objetivo": 710.4736,
+        "objetivo": 706.8046,
         "objetivo_inicial": 711.3712,
         "portafolio": "A",
         "proba": 0.8355,
@@ -355,42 +287,144 @@
         "sector": "Information Technology",
         "stop": 545.7012,
         "ticker": "STX"
+      },
+      {
+        "atr_entrada": 7.3876,
+        "dia_limite": "2027-01-05",
+        "entrada": 93.998,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 218,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 113.62
+          }
+        ],
+        "id": 342,
+        "objetivo": 113.62,
+        "objetivo_inicial": 113.62,
+        "portafolio": "A",
+        "proba": 0.8355,
+        "score_fundamental": 23.1,
+        "sector": "Financials",
+        "stop": 82.7182,
+        "ticker": "COIN"
+      },
+      {
+        "atr_entrada": 18.1831,
+        "dia_limite": "2027-01-05",
+        "entrada": 245.0,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 219,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 281.3662
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=17.61, resistencia=260.50",
+            "objetivo": 280.2185
+          }
+        ],
+        "id": 344,
+        "objetivo": 280.2185,
+        "objetivo_inicial": 281.3662,
+        "portafolio": "A",
+        "proba": 0.8125,
+        "score_fundamental": 85.4,
+        "sector": "Information Technology",
+        "stop": 215.6,
+        "ticker": "TER"
+      },
+      {
+        "atr_entrada": 4.1037,
+        "dia_limite": "2027-01-05",
+        "entrada": 58.165,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 220,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 66.3724
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=4.02, resistencia=63.92",
+            "objetivo": 66.209
+          }
+        ],
+        "id": 345,
+        "objetivo": 66.209,
+        "objetivo_inicial": 66.3724,
+        "portafolio": "A",
+        "proba": 0.7784,
+        "score_fundamental": 33.6,
+        "sector": "Information Technology",
+        "stop": 51.1852,
+        "ticker": "INTC"
+      },
+      {
+        "atr_entrada": 1.9116,
+        "dia_limite": "2027-01-05",
+        "entrada": 26.255,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 221,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 30.0782
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=1.85, resistencia=26.77",
+            "objetivo": 29.9509
+          }
+        ],
+        "id": 347,
+        "objetivo": 29.9509,
+        "objetivo_inicial": 30.0782,
+        "portafolio": "A",
+        "proba": 0.7784,
+        "score_fundamental": 75.8,
+        "sector": "Information Technology",
+        "stop": 23.1044,
+        "ticker": "SMCI"
+      },
+      {
+        "atr_entrada": 25.758,
+        "dia_limite": "2027-01-05",
+        "entrada": 365.6,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 222,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 417.116
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=24.66, resistencia=383.55",
+            "objetivo": 414.9164
+          }
+        ],
+        "id": 349,
+        "objetivo": 414.9164,
+        "objetivo_inicial": 417.116,
+        "portafolio": "A",
+        "proba": 0.7784,
+        "score_fundamental": 91.1,
+        "sector": "Information Technology",
+        "stop": 321.728,
+        "ticker": "WDC"
       }
     ],
     "B": [
-      {
-        "atr_entrada": 20.6933,
-        "dia_limite": "2026-12-21",
-        "entrada": 225.75,
-        "fecha_entrada": "2026-12-08",
-        "grupo": 207,
-        "historial_objetivos": [
-          {
-            "fecha": "2026-12-08",
-            "motivo": "objetivo inicial",
-            "objetivo": 273.22
-          },
-          {
-            "fecha": "2026-12-16",
-            "motivo": "recálculo: ATR=18.51, resistencia=260.50",
-            "objetivo": 262.7732
-          },
-          {
-            "fecha": "2026-12-18",
-            "motivo": "recálculo: ATR=18.18, resistencia=260.50",
-            "objetivo": 262.1161
-          }
-        ],
-        "id": 325,
-        "objetivo": 262.1161,
-        "objetivo_inicial": 273.22,
-        "portafolio": "B",
-        "proba": 0.8684,
-        "score_fundamental": 86.6,
-        "sector": "Information Technology",
-        "stop": null,
-        "ticker": "TER"
-      },
       {
         "atr_entrada": 17.819,
         "dia_limite": "2026-12-31",
@@ -412,10 +446,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=17.48, resistencia=234.15",
             "objetivo": 238.2893
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=17.07, resistencia=234.15",
+            "objetivo": 237.4681
           }
         ],
         "id": 326,
-        "objetivo": 238.2893,
+        "objetivo": 237.4681,
         "objetivo_inicial": 278.7308,
         "portafolio": "B",
         "proba": 0.9026,
@@ -445,10 +484,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=27.70, resistencia=387.49",
             "objetivo": 393.1475
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=26.80, resistencia=387.49",
+            "objetivo": 391.3566
           }
         ],
         "id": 328,
-        "objetivo": 393.1475,
+        "objetivo": 391.3566,
         "objetivo_inicial": 477.24,
         "portafolio": "B",
         "proba": 0.9026,
@@ -478,10 +522,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=36.65, resistencia=515.64",
             "objetivo": 546.3917
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=35.47, resistencia=515.64",
+            "objetivo": 544.0315
           }
         ],
         "id": 330,
-        "objetivo": 546.3917,
+        "objetivo": 544.0315,
         "objetivo_inicial": 643.1306,
         "portafolio": "B",
         "proba": 0.8624,
@@ -506,10 +555,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=22.66, resistencia=295.19",
             "objetivo": 325.8192
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=22.00, resistencia=295.19",
+            "objetivo": 324.4907
           }
         ],
         "id": 334,
-        "objetivo": 325.8192,
+        "objetivo": 324.4907,
         "objetivo_inicial": 368.9601,
         "portafolio": "B",
         "proba": 0.8355,
@@ -534,10 +588,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=51.40, resistencia=705.30",
             "objetivo": 784.1584
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=49.33, resistencia=705.30",
+            "objetivo": 780.03
           }
         ],
         "id": 335,
-        "objetivo": 784.1584,
+        "objetivo": 780.03,
         "objetivo_inicial": 787.1106,
         "portafolio": "B",
         "proba": 0.8355,
@@ -562,10 +621,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=12.52, resistencia=176.92",
             "objetivo": 197.1725
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=12.01, resistencia=176.92",
+            "objetivo": 196.1505
           }
         ],
         "id": 337,
-        "objetivo": 197.1725,
+        "objetivo": 196.1505,
         "objetivo_inicial": 197.9546,
         "portafolio": "B",
         "proba": 0.8355,
@@ -590,10 +654,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=64.90, resistencia=877.00",
             "objetivo": 927.6232
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=62.13, resistencia=877.00",
+            "objetivo": 922.0716
           }
         ],
         "id": 339,
-        "objetivo": 927.6232,
+        "objetivo": 922.0716,
         "objetivo_inicial": 922.9266,
         "portafolio": "B",
         "proba": 0.8355,
@@ -618,10 +687,15 @@
             "fecha": "2026-12-18",
             "motivo": "recálculo: ATR=45.18, resistencia=634.82",
             "objetivo": 710.4736
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=43.34, resistencia=634.82",
+            "objetivo": 706.8046
           }
         ],
         "id": 341,
-        "objetivo": 710.4736,
+        "objetivo": 706.8046,
         "objetivo_inicial": 711.3712,
         "portafolio": "B",
         "proba": 0.8355,
@@ -629,14 +703,121 @@
         "sector": "Information Technology",
         "stop": null,
         "ticker": "STX"
+      },
+      {
+        "atr_entrada": 7.3876,
+        "dia_limite": "2027-01-05",
+        "entrada": 93.998,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 218,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 113.62
+          }
+        ],
+        "id": 343,
+        "objetivo": 113.62,
+        "objetivo_inicial": 113.62,
+        "portafolio": "B",
+        "proba": 0.8355,
+        "score_fundamental": 23.1,
+        "sector": "Financials",
+        "stop": null,
+        "ticker": "COIN"
+      },
+      {
+        "atr_entrada": 4.1037,
+        "dia_limite": "2027-01-05",
+        "entrada": 58.165,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 220,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 66.3724
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=4.02, resistencia=63.92",
+            "objetivo": 66.209
+          }
+        ],
+        "id": 346,
+        "objetivo": 66.209,
+        "objetivo_inicial": 66.3724,
+        "portafolio": "B",
+        "proba": 0.7784,
+        "score_fundamental": 33.6,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "INTC"
+      },
+      {
+        "atr_entrada": 1.9116,
+        "dia_limite": "2027-01-05",
+        "entrada": 26.255,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 221,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 30.0782
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=1.85, resistencia=26.77",
+            "objetivo": 29.9509
+          }
+        ],
+        "id": 348,
+        "objetivo": 29.9509,
+        "objetivo_inicial": 30.0782,
+        "portafolio": "B",
+        "proba": 0.7784,
+        "score_fundamental": 75.8,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "SMCI"
+      },
+      {
+        "atr_entrada": 25.758,
+        "dia_limite": "2027-01-05",
+        "entrada": 365.6,
+        "fecha_entrada": "2026-12-21",
+        "grupo": 222,
+        "historial_objetivos": [
+          {
+            "fecha": "2026-12-21",
+            "motivo": "objetivo inicial",
+            "objetivo": 417.116
+          },
+          {
+            "fecha": "2026-12-21",
+            "motivo": "recálculo: ATR=24.66, resistencia=383.55",
+            "objetivo": 414.9164
+          }
+        ],
+        "id": 350,
+        "objetivo": 414.9164,
+        "objetivo_inicial": 417.116,
+        "portafolio": "B",
+        "proba": 0.7784,
+        "score_fundamental": 91.1,
+        "sector": "Information Technology",
+        "stop": null,
+        "ticker": "WDC"
       }
     ]
   },
   "ultima_ejecucion": {
     "postcierre": {
-      "cuando": "2026-12-18T18:00:39.159834-05:00",
-      "run": "50373476772",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50373476772"
+      "cuando": "2026-12-21T18:00:50.031122-05:00",
+      "run": "50914646131",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50914646131"
     },
     "preapertura": {
       "cuando": "2026-12-21T08:45:55.928743-05:00",
@@ -644,6 +825,6 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50763148268"
     }
   },
-  "ultima_postcierre": "2026-12-18",
+  "ultima_postcierre": "2026-12-21",
   "ultima_preapertura": "2026-12-21"
 }

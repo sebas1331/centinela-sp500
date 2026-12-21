@@ -195,3 +195,9 @@ DELL | dd=40.5% | prob=0.812 | ENTRADA DESCARTADA: ya hay posición abierta en C
 TER | dd=49.7% | prob=0.812 | ENTRADA SOLO EN CARTERA A: ya hay posición abierta en Cartera B.
 MRVL | dd=46.9% | prob=0.778 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 DECIDIDAS PARA ENTRAR HOY (5): ['COIN', 'TER', 'INTC', 'SMCI', 'WDC']
+
+===== escaneo postcierre 2026-12-21 18:00:50 ET =====
+POST-CIERRE 2026-12-21
+entradas ejecutadas: ['COIN', 'TER', 'INTC', 'SMCI', 'WDC']
+cambios de objetivo: 23
+cierres: [('BE', 'A', 'tiempo', 0.0699), ('TER', 'B', 'tiempo', 0.0822)]
