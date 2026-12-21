@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T11:48:57.482688-05:00",
+  "actualizado": "2026-12-21T11:49:28.106713-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-18T14:34:47.885555-05:00",
@@ -51,11 +51,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50413205410"
     },
     "vigilante": {
-      "cuando": "2026-12-20T13:48:50.062133-05:00",
-      "detalle": "El ejecutor del Mac no reportó la orden 2026-12-18|A|COHR|compra (compra de 4 COHR). O su run no llegó a correr, o falló antes de publicar. Revisa los runs del ejecutor en Actions.",
-      "resultado": "fallo:job-en-rojo (fallo:4-problemas)",
-      "run": "50665280972",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50665280972"
+      "cuando": "2026-12-21T11:49:28.106713-05:00",
+      "detalle": "El vigilante de precios está en reposo (la sesión ya cerró) y hay 2 posición(es) con nivel sin vigilar.",
+      "resultado": "fallo:job-en-rojo (fallo:1-problemas)",
+      "run": "50850193658",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50850193658"
     },
     "vigilante_precios": {
       "cuando": "2026-12-21T11:40:48.354951-05:00",
