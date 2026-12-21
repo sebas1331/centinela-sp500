@@ -1,7 +1,87 @@
 {
-  "actualizado": "2026-12-18T18:00:39.159853-05:00",
+  "actualizado": "2026-12-21T08:45:55.928764-05:00",
   "contador_grupo": 217,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 7.3876,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-21",
+      "notas": "prob=0.835 score_fund=23.1 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.8355,
+      "resistencia": 113.62,
+      "score_fundamental": 23.1,
+      "sector": "Financials",
+      "target_analista": 173.36171,
+      "ticker": "COIN",
+      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
+    },
+    {
+      "atr": 18.1831,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-21",
+      "notas": "prob=0.812 score_fund=85.4 sent=0.0 (n=0)",
+      "proba": 0.8125,
+      "resistencia": 260.5,
+      "score_fundamental": 85.4,
+      "sector": "Information Technology",
+      "target_analista": 376.8125,
+      "ticker": "TER",
+      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
+    },
+    {
+      "atr": 4.1037,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-21",
+      "notas": "prob=0.778 score_fund=33.6 sent=0.0 (n=0) (EXCEPCIONAL: entra pese a deterioro)",
+      "proba": 0.7784,
+      "resistencia": 63.92,
+      "score_fundamental": 33.6,
+      "sector": "Information Technology",
+      "target_analista": 86.80952,
+      "ticker": "INTC",
+      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
+    },
+    {
+      "atr": 1.9116,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-21",
+      "notas": "prob=0.778 score_fund=75.8 sent=0.0 (n=0)",
+      "proba": 0.7784,
+      "resistencia": 26.74,
+      "score_fundamental": 75.8,
+      "sector": "Information Technology",
+      "target_analista": 43.6,
+      "ticker": "SMCI",
+      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
+    },
+    {
+      "atr": 25.758,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-21",
+      "notas": "prob=0.778 score_fund=91.1 sent=0.0 (n=0)",
+      "proba": 0.7784,
+      "resistencia": 383.55,
+      "score_fundamental": 91.1,
+      "sector": "Information Technology",
+      "target_analista": 569.5,
+      "ticker": "WDC",
+      "timestamp_escaneo": "2026-12-21T08:45:05.001365-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -559,11 +639,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50373476772"
     },
     "preapertura": {
-      "cuando": "2026-12-18T08:45:57.064013-05:00",
-      "run": "50265778518",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50265778518"
+      "cuando": "2026-12-21T08:45:55.928743-05:00",
+      "run": "50763148268",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50763148268"
     }
   },
   "ultima_postcierre": "2026-12-18",
-  "ultima_preapertura": "2026-12-18"
+  "ultima_preapertura": "2026-12-21"
 }
