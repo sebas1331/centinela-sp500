@@ -1,22 +1,8 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-21T08:46:30.259364-05:00",
+  "generado": "2026-12-21T18:01:33.108467-05:00",
   "ordenes": [
-    {
-      "acciones": 6,
-      "cartera": "A",
-      "fecha_limite": "2026-12-21",
-      "id": "2026-12-21|A|BE|venta_tiempo",
-      "id_operacion": 323,
-      "objetivo": null,
-      "precio_simulador": null,
-      "referencia": null,
-      "sesion": "2026-12-21",
-      "stop": null,
-      "ticker": "BE",
-      "tipo": "venta_tiempo"
-    },
     {
       "acciones": 15,
       "cartera": "A",
