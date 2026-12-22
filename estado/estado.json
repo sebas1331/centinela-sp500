@@ -1,7 +1,85 @@
 {
-  "actualizado": "2026-12-21T18:00:50.031148-05:00",
+  "actualizado": "2026-12-22T08:46:07.780985-05:00",
   "contador_grupo": 222,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 17.0741,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-22",
+      "notas": "prob=0.798 score_fund=59.5 sent=0.0 (n=0)",
+      "proba": 0.7984,
+      "resistencia": 234.15,
+      "score_fundamental": 59.5,
+      "sector": "Industrials",
+      "target_analista": 278.73077,
+      "ticker": "BE",
+      "timestamp_escaneo": "2026-12-22T08:45:05.001436-05:00"
+    },
+    {
+      "atr": 21.4278,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-22",
+      "notas": "prob=0.755 score_fund=66.4 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 303.25,
+      "score_fundamental": 66.4,
+      "sector": "Information Technology",
+      "target_analista": 373.2138,
+      "ticker": "CIEN",
+      "timestamp_escaneo": "2026-12-22T08:45:05.001436-05:00"
+    },
+    {
+      "atr": 5.7714,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-22",
+      "notas": "prob=0.755 score_fund=59.7 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 90.22,
+      "score_fundamental": 59.7,
+      "sector": "Information Technology",
+      "target_analista": 142.45454,
+      "ticker": "FLEX",
+      "timestamp_escaneo": "2026-12-22T08:45:05.001436-05:00"
+    },
+    {
+      "atr": 13.6064,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-22",
+      "notas": "prob=0.755 score_fund=86.9 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 216.844,
+      "score_fundamental": 86.9,
+      "sector": "Information Technology",
+      "target_analista": 330.06668,
+      "ticker": "LRCX",
+      "timestamp_escaneo": "2026-12-22T08:45:05.001436-05:00"
+    },
+    {
+      "atr": 17.6093,
+      "carteras": [
+        "B"
+      ],
+      "fecha_decision": "2026-12-22",
+      "notas": "prob=0.755 score_fund=85.5 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 260.5,
+      "score_fundamental": 85.5,
+      "sector": "Information Technology",
+      "target_analista": 376.8125,
+      "ticker": "TER",
+      "timestamp_escaneo": "2026-12-22T08:45:05.001436-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -820,11 +898,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50914646131"
     },
     "preapertura": {
-      "cuando": "2026-12-21T08:45:55.928743-05:00",
-      "run": "50763148268",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50763148268"
+      "cuando": "2026-12-22T08:46:07.780962-05:00",
+      "run": "51014121896",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51014121896"
     }
   },
   "ultima_postcierre": "2026-12-21",
-  "ultima_preapertura": "2026-12-21"
+  "ultima_preapertura": "2026-12-22"
 }
