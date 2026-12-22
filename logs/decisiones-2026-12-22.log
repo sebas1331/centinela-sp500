@@ -199,3 +199,9 @@ STX | dd=46.5% | prob=0.755 | ENTRADA DESCARTADA: ya hay posición abierta en Ca
 SMCI | dd=78.5% | prob=0.755 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 TER | dd=49.9% | prob=0.755 | ENTRADA SOLO EN CARTERA B: ya hay posición abierta en Cartera A.
 DECIDIDAS PARA ENTRAR HOY (5): ['BE', 'CIEN', 'FLEX', 'LRCX', 'TER']
+
+===== escaneo postcierre 2026-12-22 18:00:58 ET =====
+POST-CIERRE 2026-12-22
+entradas ejecutadas: ['BE', 'FLEX', 'LRCX']
+cambios de objetivo: 23
+cierres: [('COHR', 'A', 'stop', -0.12)]
