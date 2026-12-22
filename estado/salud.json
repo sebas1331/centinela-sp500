@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T15:19:18.235159-05:00",
+  "actualizado": "2026-12-22T15:31:26.883295-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-22T15:15:24.936318-05:00",
@@ -51,11 +51,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/50952524072"
     },
     "vigilante": {
-      "cuando": "2026-12-22T09:56:40.969292-05:00",
+      "cuando": "2026-12-22T15:31:26.883295-05:00",
       "detalle": "El vigilante de precios está en reposo (la sesión ya cerró) y hay 4 posición(es) con nivel sin vigilar.",
       "resultado": "fallo:job-en-rojo (fallo:1-problemas)",
-      "run": "51088452631",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51088452631"
+      "run": "51162340284",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51162340284"
     },
     "vigilante_precios": {
       "cuando": "2026-12-22T15:19:18.235159-05:00",
