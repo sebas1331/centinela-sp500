@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-22T18:00:58.695544-05:00",
+  "actualizado": "2026-12-23T08:45:54.951204-05:00",
   "contador_grupo": 227,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 21.9953,
+      "carteras": [
+        "A"
+      ],
+      "fecha_decision": "2026-12-23",
+      "notas": "prob=0.812 score_fund=60.2 sent=0.0 (n=0)",
+      "proba": 0.8125,
+      "resistencia": 295.19,
+      "score_fundamental": 60.2,
+      "sector": "Information Technology",
+      "target_analista": 368.96008,
+      "ticker": "COHR",
+      "timestamp_escaneo": "2026-12-23T08:45:05.001516-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -1063,11 +1079,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51165542321"
     },
     "preapertura": {
-      "cuando": "2026-12-22T08:46:07.780962-05:00",
-      "run": "51014121896",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51014121896"
+      "cuando": "2026-12-23T08:45:54.951183-05:00",
+      "run": "51289309769",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51289309769"
     }
   },
   "ultima_postcierre": "2026-12-22",
-  "ultima_preapertura": "2026-12-22"
+  "ultima_preapertura": "2026-12-23"
 }
