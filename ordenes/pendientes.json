@@ -1,50 +1,22 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-22T18:01:38.445986-05:00",
+  "generado": "2026-12-23T08:46:30.201432-05:00",
   "ordenes": [
     {
-      "acciones": 6,
+      "acciones": 4,
       "cartera": "A",
-      "fecha_limite": "2027-01-06",
-      "id": "2026-12-22|A|BE|compra",
+      "fecha_limite": "2027-01-07",
+      "id": "2026-12-23|A|COHR|compra",
       "id_operacion": null,
-      "objetivo": 278.73,
+      "objetivo": 368.96,
       "precio_simulador": null,
-      "referencia": 210.72,
-      "sesion": "2026-12-22",
-      "stop": 185.43,
-      "ticker": "BE",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 16,
-      "cartera": "A",
-      "fecha_limite": "2027-01-06",
-      "id": "2026-12-22|A|FLEX|compra",
-      "id_operacion": null,
-      "objetivo": 99.05,
-      "precio_simulador": null,
-      "referencia": 87.51,
-      "sesion": "2026-12-22",
-      "stop": 77.01,
-      "ticker": "FLEX",
-      "tipo": "compra"
-    },
-    {
-      "acciones": 7,
-      "cartera": "A",
-      "fecha_limite": "2027-01-06",
-      "id": "2026-12-22|A|LRCX|compra",
-      "id_operacion": null,
-      "objetivo": 218.34,
-      "precio_simulador": null,
-      "referencia": 191.13,
-      "sesion": "2026-12-22",
-      "stop": 168.19,
-      "ticker": "LRCX",
+      "referencia": 284.54,
+      "sesion": "2026-12-23",
+      "stop": 250.4,
+      "ticker": "COHR",
       "tipo": "compra"
     }
   ],
-  "sesion": "2026-12-22"
+  "sesion": "2026-12-23"
 }
