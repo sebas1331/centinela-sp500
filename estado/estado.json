@@ -1,7 +1,56 @@
 {
-  "actualizado": "2026-12-23T18:00:39.603820-05:00",
+  "actualizado": "2026-12-24T08:45:44.183688-05:00",
   "contador_grupo": 228,
-  "entradas_pendientes": [],
+  "entradas_pendientes": [
+    {
+      "atr": 20.8542,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-24",
+      "notas": "prob=0.755 score_fund=86.5 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 350.12,
+      "score_fundamental": 86.5,
+      "sector": "Information Technology",
+      "target_analista": 539.6857,
+      "ticker": "AMAT",
+      "timestamp_escaneo": "2026-12-24T08:45:05.001384-05:00"
+    },
+    {
+      "atr": 9.1532,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-24",
+      "notas": "prob=0.755 score_fund=83.8 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 156.9,
+      "score_fundamental": 83.8,
+      "sector": "Information Technology",
+      "target_analista": 206.8077,
+      "ticker": "KLAC",
+      "timestamp_escaneo": "2026-12-24T08:45:05.001384-05:00"
+    },
+    {
+      "atr": 12.5549,
+      "carteras": [
+        "A",
+        "B"
+      ],
+      "fecha_decision": "2026-12-24",
+      "notas": "prob=0.755 score_fund=86.1 sent=0.0 (n=0)",
+      "proba": 0.7549,
+      "resistencia": 211.975,
+      "score_fundamental": 86.1,
+      "sector": "Industrials",
+      "target_analista": 306.886,
+      "ticker": "VRT",
+      "timestamp_escaneo": "2026-12-24T08:45:05.001384-05:00"
+    }
+  ],
   "posiciones": {
     "A": [
       {
@@ -1166,11 +1215,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51431680207"
     },
     "preapertura": {
-      "cuando": "2026-12-23T08:45:54.951183-05:00",
-      "run": "51289309769",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51289309769"
+      "cuando": "2026-12-24T08:45:44.183669-05:00",
+      "run": "51548359971",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51548359971"
     }
   },
   "ultima_postcierre": "2026-12-23",
-  "ultima_preapertura": "2026-12-23"
+  "ultima_preapertura": "2026-12-24"
 }
