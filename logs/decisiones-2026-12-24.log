@@ -194,3 +194,9 @@ INTC | dd=59.3% | prob=0.755 | ENTRADA DESCARTADA: ya hay posición abierta en C
 SMCI | dd=77.7% | prob=0.755 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 WDC | dd=54.7% | prob=0.755 | ENTRADA DESCARTADA: ya hay posición abierta en Cartera A y Cartera B.
 DECIDIDAS PARA ENTRAR HOY (3): ['AMAT', 'KLAC', 'VRT']
+
+===== escaneo postcierre 2026-12-24 15:33:40 ET =====
+POST-CIERRE 2026-12-24
+entradas ejecutadas: ['AMAT', 'KLAC', 'VRT']
+cambios de objetivo: 29
+cierres: []
