@@ -1,22 +1,50 @@
 {
   "cartera_broker": "A",
   "descartes_broker": [],
-  "generado": "2026-12-23T18:01:24.388114-05:00",
+  "generado": "2026-12-24T08:46:24.592276-05:00",
   "ordenes": [
     {
       "acciones": 4,
       "cartera": "A",
-      "fecha_limite": "2027-01-07",
-      "id": "2026-12-23|A|COHR|compra",
+      "fecha_limite": "2027-01-08",
+      "id": "2026-12-24|A|AMAT|compra",
       "id_operacion": null,
-      "objetivo": 368.96,
+      "objetivo": 350.12,
       "precio_simulador": null,
-      "referencia": 284.54,
-      "sesion": "2026-12-23",
-      "stop": 250.4,
-      "ticker": "COHR",
+      "referencia": 302.12,
+      "sesion": "2026-12-24",
+      "stop": 265.87,
+      "ticker": "AMAT",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 10,
+      "cartera": "A",
+      "fecha_limite": "2027-01-08",
+      "id": "2026-12-24|A|KLAC|compra",
+      "id_operacion": null,
+      "objetivo": 158.88,
+      "precio_simulador": null,
+      "referencia": 140.57,
+      "sesion": "2026-12-24",
+      "stop": 123.7,
+      "ticker": "KLAC",
+      "tipo": "compra"
+    },
+    {
+      "acciones": 7,
+      "cartera": "A",
+      "fecha_limite": "2027-01-08",
+      "id": "2026-12-24|A|VRT|compra",
+      "id_operacion": null,
+      "objetivo": 212.08,
+      "precio_simulador": null,
+      "referencia": 186.97,
+      "sesion": "2026-12-24",
+      "stop": 164.53,
+      "ticker": "VRT",
       "tipo": "compra"
     }
   ],
-  "sesion": "2026-12-23"
+  "sesion": "2026-12-24"
 }
