@@ -1,0 +1,22 @@
+{
+ "arrancado": "2026-12-24T13:00:50.382772-05:00",
+ "broker": null,
+ "cuando": "2026-12-24T13:00:50.667598-05:00",
+ "error_broker": null,
+ "estado": "en-reposo",
+ "historial": [
+  {
+   "cuando": "2026-12-24T13:00:50.667598-05:00",
+   "estado": "en-reposo",
+   "n": 0,
+   "run": "51634968966",
+   "sin_stop": null
+  }
+ ],
+ "motivo": "la sesión ya cerró",
+ "reinicios": 0,
+ "relevo": null,
+ "run": "51634968966",
+ "url_run": "https://github.com/sebas1331/centinela-sp500/actions/runs/51634968966",
+ "vigiladas": []
+}
