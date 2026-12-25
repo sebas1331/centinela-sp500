@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T09:07:34.833478-05:00",
+  "actualizado": "2026-12-25T09:42:03.812640-05:00",
   "runs": {
     "apertura": {
       "cuando": "2026-12-24T15:30:28.907941-05:00",
@@ -51,11 +51,11 @@
       "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51694572358"
     },
     "vigilante": {
-      "cuando": "2026-12-24T15:13:36.613368-05:00",
-      "detalle": "",
-      "resultado": "ok",
-      "run": "51659325859",
-      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51659325859"
+      "cuando": "2026-12-25T09:42:03.812640-05:00",
+      "detalle": "El ejecutor del Mac no reportó la orden 2026-12-24|A|AMAT|compra (compra de 4 AMAT). O su run no llegó a correr, o falló antes de publicar. Revisa los runs del ejecutor en Actions.",
+      "resultado": "fallo:job-en-rojo (fallo:3-problemas)",
+      "run": "51801269757",
+      "url": "https://github.com/sebas1331/centinela-sp500/actions/runs/51801269757"
     },
     "vigilante_precios": {
       "cuando": "2026-12-24T13:01:04.923204-05:00",
